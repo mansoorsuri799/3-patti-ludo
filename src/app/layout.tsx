@@ -28,25 +28,25 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://cardrummyapp.com.pk'),
+  metadataBase: new URL('https://3pattiludo.net.pk'),
   title: {
-    default: "Card Rummy Pakistan v1.231 Free Download Official APK",
-    template: "%s | Card Rummy"
+    default: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
+    template: "%s | 3 Patti Ludo"
   },
-  description: "Card Rummy 2026 - Pakistan's #1 card game platform. Download Card Rummy APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash. Fast withdrawals via JazzCash & EasyPaisa. Join 500K+ players!",
+  description: "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Download 3 Patti Ludo APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash. Fast withdrawals via JazzCash & EasyPaisa. Join 500K+ players!",
   keywords: [
-    "Card Rummy",
-    "card rummy game",
-    "card rummy download",
-    "card rummy app",
-    "card rummy apk",
-    "card rummy pakistan",
-    "card rummy online",
-    "download card rummy",
-    "card rummy real money",
-    "3 Patti Card Rummy",
-    "how to play card rummy",
-    "card rummy 2026",
+    "3 Patti Ludo",
+    "3 Patti Ludo game",
+    "3 Patti Ludo download",
+    "3 Patti Ludo app",
+    "3 Patti Ludo apk",
+    "3 Patti Ludo pakistan",
+    "3 Patti Ludo online",
+    "download 3 Patti Ludo",
+    "3 Patti Ludo real money",
+    "3 Patti Ludo APK Pakistan",
+    "how to play 3 Patti Ludo",
+    "3 Patti Ludo 2026",
     "Pakistan card games",
     "Teen Patti game",
     "online rummy game",
@@ -64,9 +64,9 @@ export const metadata: Metadata = {
     "play rummy online",
     "rummy game download"
   ],
-  authors: [{ name: "Card Rummy Team" }],
-  creator: "Card Rummy",
-  publisher: "Card Rummy",
+  authors: [{ name: "3 Patti Ludo Team" }],
+  creator: "3 Patti Ludo",
+  publisher: "3 Patti Ludo",
   robots: {
     index: true,
     follow: true,
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: '/favicon.ico', type: 'image/x-icon', sizes: '256x256' },
-      { url: '/card-rummy.webp', type: 'image/webp', sizes: '512x512' }
+      { url: '/3-patti-ludo.webp', type: 'image/webp', sizes: '512x512' }
     ],
     apple: [
       { url: '/apple-icon.png', sizes: '180x180' }
@@ -94,45 +94,45 @@ export const metadata: Metadata = {
     google: "8a7c21f6e90a89ef",
   },
   alternates: {
-    canonical: "https://cardrummyapp.com.pk",
+    canonical: "https://3pattiludo.net.pk",
   },
   openGraph: {
-    title: "Card Rummy Pakistan v1.231 Free Download Official APK",
-    description: "Card Rummy 2026 - Pakistan's #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!",
-    url: "https://cardrummyapp.com.pk",
-    siteName: "Card Rummy",
+    title: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
+    description: "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!",
+    url: "https://3pattiludo.net.pk",
+    siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://cardrummyapp.com.pk/feature/og-image.webp",
+        url: "https://3pattiludo.net.pk/feature/og-image.webp",
         width: 512,
         height: 512,
-        alt: "Card Rummy - Premier Card Gaming Platform",
+        alt: "3 Patti Ludo - Premier Card Gaming Platform",
       },
       {
-        url: "https://cardrummyapp.com.pk/feature/og-image-square.webp",
+        url: "https://3pattiludo.net.pk/feature/og-image-square.webp",
         width: 512,
         height: 512,
-        alt: "Card Rummy - Premier Card Gaming Platform",
+        alt: "3 Patti Ludo - Premier Card Gaming Platform",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Card Rummy Pakistan v1.231 Free Download Official APK",
-    description: "Card Rummy 2026 - Pakistan's #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!",
-    creator: "@cardrummy",
+    title: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
+    description: "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!",
+    creator: "@3pattiludo",
     images: [
       {
-        url: "https://cardrummyapp.com.pk/feature/twitter-card.webp",
+        url: "https://3pattiludo.net.pk/feature/twitter-card.webp",
         width: 512,
         height: 512,
-        alt: "Card Rummy - Premier Card Gaming Platform",
+        alt: "3 Patti Ludo - Premier Card Gaming Platform",
       }
     ],
   },
-  applicationName: "Card Rummy",
+  applicationName: "3 Patti Ludo",
   category: "Gaming",
   classification: "Card Gaming Platform",
 };
@@ -149,7 +149,7 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-status-bar-style" content="black" />
         <link rel="icon" href="/favicon.ico" type="image/x-icon" sizes="256x256" />
         <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-        <link rel="icon" href="/card-rummy.webp" type="image/webp" sizes="512x512" />
+        <link rel="icon" href="/3-patti-ludo.webp" type="image/webp" sizes="512x512" />
         <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180" />
         
         {/* Preconnect to external domains for faster loading */}
@@ -213,13 +213,13 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "Card Rummy",
-              "url": "https://cardrummyapp.com.pk",
-              "logo": "https://cardrummyapp.com.pk/card-rummy.webp",
-              "description": "Card Rummy is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, and many other card games with real cash rewards.",
+              "name": "3 Patti Ludo",
+              "url": "https://3pattiludo.net.pk",
+              "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+              "description": "3 Patti Ludo is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, and many other card games with real cash rewards.",
               "sameAs": [
-                "https://facebook.com/cardrummy",
-                "https://twitter.com/cardrummy"
+                "https://facebook.com/3pattiludo",
+                "https://twitter.com/3pattiludo"
               ]
             })
           }}
@@ -233,7 +233,7 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "SoftwareApplication",
-              "name": "Card Rummy",
+              "name": "3 Patti Ludo",
               "operatingSystem": "Android",
               "applicationCategory": "GameApplication",
               "offers": {

@@ -1,6 +1,6 @@
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 
-const BASE = "https://cardrummyapp.com.pk";
+const BASE = "https://3pattiludo.net.pk";
 
 function safeJsonLd(obj: object): string {
   return JSON.stringify(obj).replace(/</g, "\\u003c");
@@ -24,7 +24,7 @@ export default function BlogPostSchema({
   slug,
   datePublished,
   dateModified,
-  image = `${BASE}/card-rummy.webp`,
+  image = `${BASE}/3-patti-ludo.webp`,
   breadcrumbOnly = false,
   articleBody,
 }: BlogPostSchemaProps) {
@@ -46,15 +46,15 @@ export default function BlogPostSchema({
     description,
     url,
     image,
-    author: { "@type": "Organization", name: "Card Rummy", url: BASE },
+    author: { "@type": "Organization", name: "3 Patti Ludo", url: BASE },
     publisher: {
       "@type": "Organization",
-      name: "Card Rummy",
+      name: "3 Patti Ludo",
       logo: {
         "@type": "ImageObject",
-        url: `${BASE}/card-rummy.webp`,
+        url: `${BASE}/3-patti-ludo.webp`,
         ...imageObjectLicensing,
-        creditText: "Card Rummy logo",
+        creditText: "3 Patti Ludo logo",
       },
     },
     datePublished,

@@ -5,9 +5,9 @@ import Script from 'next/script';
 import CtaButton from '@/components/CtaButton';
 
 export const metadata: Metadata = {
-  title: 'About Card Rummy - Pakistan\'s Premier Card Gaming Platform',
-  description: 'Learn about Card Rummy, our history, mission, and vision for creating the best card gaming platform in Pakistan with Teen Patti, Rummy and more.',
-  keywords: ['Card Rummy about', 'about us', 'gaming company Pakistan', 'Card Rummy history', 'card gaming platform', 'Teen Patti', '3 Patti'],
+  title: 'About 3 Patti Ludo - Pakistan\'s Premier Card Gaming Platform',
+  description: 'Learn about 3 Patti Ludo, our history, mission, and vision for creating the best card gaming platform in Pakistan with Teen Patti, Rummy and more.',
+  keywords: ['3 Patti Ludo about', 'about us', 'gaming company Pakistan', '3 Patti Ludo history', 'card gaming platform', 'Teen Patti', '3 Patti'],
   robots: {
     index: true,
     follow: true,
@@ -19,29 +19,29 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://cardrummyapp.com.pk/about-us",
+    canonical: "https://3pattiludo.net.pk/about-us",
   },
   openGraph: {
-    title: 'About Card Rummy - Pakistan\'s Premier Card Gaming Platform',
-    description: 'Learn about Card Rummy, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
-    url: "https://cardrummyapp.com.pk/about-us",
-    siteName: "Card Rummy",
+    title: 'About 3 Patti Ludo - Pakistan\'s Premier Card Gaming Platform',
+    description: 'Learn about 3 Patti Ludo, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
+    url: "https://3pattiludo.net.pk/about-us",
+    siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://cardrummyapp.com.pk/feature/og-image.webp",
+        url: "https://3pattiludo.net.pk/feature/og-image.webp",
         width: 512,
         height: 512,
-        alt: "About Card Rummy - Premier Card Gaming Platform",
+        alt: "About 3 Patti Ludo - Premier Card Gaming Platform",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: 'About Card Rummy - Pakistan\'s Premier Card Gaming Platform',
-    description: 'Learn about Card Rummy, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
-    images: ["https://cardrummyapp.com.pk/feature/twitter-card.webp"],
+    title: 'About 3 Patti Ludo - Pakistan\'s Premier Card Gaming Platform',
+    description: 'Learn about 3 Patti Ludo, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
+    images: ["https://3pattiludo.net.pk/feature/twitter-card.webp"],
   },
 };
 
@@ -62,9 +62,9 @@ export default function AboutPage() {
                 <Link href="/" className="block">
                   <div className="relative w-[280px] h-[280px] md:w-[320px] md:h-[320px] mx-auto md:mx-0 rounded-lg overflow-hidden bg-[#0A1029]">
                     <Image 
-                      src="/card-rummy.webp" 
-                      alt="Card Rummy – Pakistan's Premier Card Gaming Platform"
-                      title="About Card Rummy – Pakistan's #1 Card Game App"
+                      src="/3-patti-ludo.webp" 
+                      alt="3 Patti Ludo – Pakistan's Premier Card Gaming Platform"
+                      title="About 3 Patti Ludo – Pakistan's #1 Card Game App"
                       width={320}
                       height={320}
                       sizes="(max-width: 768px) 280px, 320px"
@@ -77,7 +77,7 @@ export default function AboutPage() {
               <div className="md:w-2/3 md:pl-4 lg:pl-6">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                    Welcome to <a href="https://www.cardrummyapp.com.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.cardrummyapp.com.pk</a>, a trusted platform to provide the latest information about 3patti <Link href="/" className="text-accent hover:underline font-semibold">Card Rummy</Link>. This is one of the most popular online casino games in Pakistan, having <span className="font-bold text-accent">500K+ users</span>. <a href="https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download Card Rummy</a> now to join thousands of players earning real cash rewards.
+                    Welcome to <a href="https://www.3pattiludo.net.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.3pattiludo.net.pk</a>, a trusted platform to provide the latest information about <Link href="/" className="text-accent hover:underline font-semibold">3 Patti Ludo</Link>. This is one of the most popular online casino games in Pakistan, having <span className="font-bold text-accent">500K+ users</span>. <a href="https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download 3 Patti Ludo</a> now to join thousands of players earning real cash rewards.
                   </p>
                   <p className="text-lg text-gray-300 leading-relaxed">
                     Hundreds of people are playing these wonderful games and earning a handsome amount on a daily or weekly basis.
@@ -91,7 +91,7 @@ export default function AboutPage() {
           <div className="bg-gradient-to-r from-orange-600 to-orange-500 rounded-2xl shadow-xl p-8 md:p-12 mb-12">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white text-center">Our Aim!</h2>
             <p className="text-lg md:text-xl text-white leading-relaxed text-center">
-              Our aim is to provide the users with the latest and updated information and earning tips about Card Rummy. For any type of information or query, you can visit our <Link href="/contact-us" className="underline hover:text-orange-100 font-semibold">contact us page</Link>.
+              Our aim is to provide the users with the latest and updated information and earning tips about 3 Patti Ludo. For any type of information or query, you can visit our <Link href="/contact-us" className="underline hover:text-orange-100 font-semibold">contact us page</Link>.
             </p>
           </div>
           
@@ -99,7 +99,7 @@ export default function AboutPage() {
           <div className="bg-secondary rounded-2xl shadow-xl p-8 text-center">
             <h2 className="text-2xl font-bold mb-4 text-white">Have Questions?</h2>
             <p className="text-gray-300 mb-6 text-lg">
-              We're here to help! Contact our team for any information or queries about Card Rummy.
+              We're here to help! Contact our team for any information or queries about 3 Patti Ludo.
             </p>
             <CtaButton href="/contact-us" icon="arrow">Contact Us</CtaButton>
           </div>
@@ -115,23 +115,23 @@ export default function AboutPage() {
             "@type": "AboutPage",
             "mainEntity": {
               "@type": "Organization",
-              "name": "Card Rummy",
-              "alternateName": "3 Patti Card Rummy",
-              "url": "https://cardrummyapp.com.pk",
-              "logo": "https://cardrummyapp.com.pk/card-rummy.webp",
-              "description": "Card Rummy is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, Dragon vs Tiger and more with real cash rewards.",
+              "name": "3 Patti Ludo",
+              "alternateName": "3 Patti Ludo",
+              "url": "https://3pattiludo.net.pk",
+              "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+              "description": "3 Patti Ludo is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, Dragon vs Tiger and more with real cash rewards.",
               "foundingDate": "2024",
               "foundingLocation": {
                 "@type": "Country",
                 "name": "Pakistan"
               },
               "sameAs": [
-                "https://facebook.com/cardrummy",
-                "https://twitter.com/cardrummy"
+                "https://facebook.com/3pattiludo",
+                "https://twitter.com/3pattiludo"
               ],
               "founder": {
                 "@type": "Person",
-                "name": "Erio Card Rummy Dev"
+                "name": "Erio 3 Patti Ludo Dev"
               }
             },
             "about": {
@@ -141,7 +141,7 @@ export default function AboutPage() {
             },
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://cardrummyapp.com.pk/about-us"
+              "@id": "https://3pattiludo.net.pk/about-us"
             }
           })
         }}
@@ -153,8 +153,8 @@ export default function AboutPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://cardrummyapp.com.pk" },
-              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://cardrummyapp.com.pk/about-us" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
+              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://3pattiludo.net.pk/about-us" }
             ]
           })
         }}

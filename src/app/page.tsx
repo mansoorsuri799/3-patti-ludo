@@ -8,23 +8,23 @@ import CtaButton from '@/components/CtaButton';
 // This additional metadata enhances the page-specific SEO
 export const metadata: Metadata = {
   title: {
-    default: "Card Rummy Pakistan v1.231 Free Download Official APK",
-    template: "%s | Card Rummy"
+    default: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
+    template: "%s | 3 Patti Ludo"
   },
-  description: "Card Rummy 2026 - Pakistan's #1 card game platform. Download Card Rummy APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash. Fast withdrawals via JazzCash & EasyPaisa. Join 500K+ players!",
+  description: "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Download 3 Patti Ludo APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash. Fast withdrawals via JazzCash & EasyPaisa. Join 500K+ players!",
   keywords: [
-    "Card Rummy",
-    "card rummy game",
-    "card rummy download",
-    "card rummy app",
-    "card rummy apk",
-    "card rummy pakistan",
-    "card rummy online",
-    "download card rummy",
-    "card rummy real money",
-    "3 Patti Card Rummy",
-    "how to play card rummy",
-    "card rummy 2026",
+    "3 Patti Ludo",
+    "3 Patti Ludo game",
+    "3 Patti Ludo download",
+    "3 Patti Ludo app",
+    "3 Patti Ludo apk",
+    "3 Patti Ludo pakistan",
+    "3 Patti Ludo online",
+    "download 3 Patti Ludo",
+    "3 Patti Ludo real money",
+    "3 Patti Ludo",
+    "how to play 3 Patti Ludo",
+    "3 Patti Ludo 2026",
     "Pakistan card games",
     "Teen Patti game",
     "online rummy game",
@@ -43,35 +43,35 @@ export const metadata: Metadata = {
     "rummy game download"
   ],
   openGraph: {
-    title: 'Card Rummy Pakistan v1.231 Free Download Official APK',
-    description: 'Card Rummy 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
+    title: '3 Patti Ludo Pakistan v1.230(1) Free Download Official APK',
+    description: '3 Patti Ludo 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
     images: [
       {
-        url: 'https://cardrummyapp.com.pk/card-rummy.webp',
+        url: 'https://3pattiludo.net.pk/3-patti-ludo.webp',
         width: 512,
         height: 512,
-        alt: 'Card Rummy - Pakistan\'s #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger.'
+        alt: '3 Patti Ludo - Pakistan\'s #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger.'
       },
       {
-        url: 'https://cardrummyapp.com.pk/feature/og-image.webp',
+        url: 'https://3pattiludo.net.pk/feature/og-image.webp',
         width: 512,
         height: 512,
-        alt: 'Card Rummy - Premier Card Gaming Platform'
+        alt: '3 Patti Ludo - Premier Card Gaming Platform'
       },
       {
-        url: 'https://cardrummyapp.com.pk/feature/og-image-square.webp',
+        url: 'https://3pattiludo.net.pk/feature/og-image-square.webp',
         width: 512,
         height: 512,
-        alt: 'Card Rummy - Premier Card Gaming Platform'
+        alt: '3 Patti Ludo - Premier Card Gaming Platform'
       }
     ],
     type: 'website'
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Card Rummy Pakistan v1.231 Free Download Official APK',
-    description: 'Card Rummy 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
-    images: ['https://cardrummyapp.com.pk/card-rummy.webp', 'https://cardrummyapp.com.pk/feature/og-image.webp']
+    title: '3 Patti Ludo Pakistan v1.230(1) Free Download Official APK',
+    description: '3 Patti Ludo 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
+    images: ['https://3pattiludo.net.pk/3-patti-ludo.webp', 'https://3pattiludo.net.pk/feature/og-image.webp']
   }
 };
 
@@ -82,29 +82,29 @@ export default function Home() {
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://cardrummyapp.com.pk/#website",
-        "url": "https://cardrummyapp.com.pk/",
-        "name": "Card Rummy",
+        "@id": "https://3pattiludo.net.pk/#website",
+        "url": "https://3pattiludo.net.pk/",
+        "name": "3 Patti Ludo",
         "description": "Pakistan's premier card game platform with Teen Patti, Rummy, Dragon Tiger and more",
         "inLanguage": "en-US"
       },
       {
         "@type": "WebPage",
-        "@id": "https://cardrummyapp.com.pk/#webpage",
-        "url": "https://cardrummyapp.com.pk/",
-        "name": "Card Rummy Pakistan v1.231 Free Download Official APK",
-        "description": "Card Rummy 2026 - Pakistan's #1 card game platform. Download Card Rummy APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash.",
-        "isPartOf": { "@id": "https://cardrummyapp.com.pk/#website" },
+        "@id": "https://3pattiludo.net.pk/#webpage",
+        "url": "https://3pattiludo.net.pk/",
+        "name": "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
+        "description": "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Download 3 Patti Ludo APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash.",
+        "isPartOf": { "@id": "https://3pattiludo.net.pk/#website" },
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": [
-            "#what-is-card-rummy",
-            "#why-card-rummy-popular",
+            "#what-is-3-patti-ludo",
+            "#why-3-patti-ludo-popular",
             "#how-to-start",
             "#download",
-            "#card-rummy-features",
-            "#card-rummy-games",
-            "#card-rummy-bonuses",
+            "#3-patti-ludo-features",
+            "#3-patti-ludo-games",
+            "#3-patti-ludo-bonuses",
             "#register-login",
             "#deposit-withdraw",
             "#safety-security",
@@ -113,55 +113,55 @@ export default function Home() {
         },
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://cardrummyapp.com.pk/card-rummy.webp",
+          "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
           "width": 512,
           "height": 512,
-          "name": "Card Rummy",
-          "description": "Card Rummy - Pakistan's #1 card game app. Official brand image. Play Teen Patti, Rummy, Dragon vs Tiger. Download Card Rummy APK for Android.",
+          "name": "3 Patti Ludo",
+          "description": "3 Patti Ludo - Pakistan's #1 card game app. Official brand image. Play Teen Patti, Rummy, Dragon vs Tiger. Download 3 Patti Ludo APK for Android.",
           ...imageObjectLicensing
         }
       },
       {
         "@type": "ImageObject",
-        "@id": "https://cardrummyapp.com.pk/card-rummy.webp#primary",
-        "url": "https://cardrummyapp.com.pk/card-rummy.webp",
-        "contentUrl": "https://cardrummyapp.com.pk/card-rummy.webp",
-        "name": "Card Rummy",
-        "description": "Card Rummy - Pakistan's premier card game app. Official Card Rummy brand image with playing cards. Play Teen Patti, Rummy, Dragon vs Tiger and win real cash. Download Card Rummy APK.",
+        "@id": "https://3pattiludo.net.pk/3-patti-ludo.webp#primary",
+        "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "contentUrl": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "name": "3 Patti Ludo",
+        "description": "3 Patti Ludo - Pakistan's premier card game app. Official 3 Patti Ludo brand image with playing cards. Play Teen Patti, Rummy, Dragon vs Tiger and win real cash. Download 3 Patti Ludo APK.",
         "width": 512,
         "height": 512,
         ...imageObjectLicensing
       },
       {
         "@type": "Organization",
-        "@id": "https://cardrummyapp.com.pk/#organization",
-        "name": "Card Rummy",
-        "url": "https://cardrummyapp.com.pk/",
+        "@id": "https://3pattiludo.net.pk/#organization",
+        "name": "3 Patti Ludo",
+        "url": "https://3pattiludo.net.pk/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://cardrummyapp.com.pk/card-rummy.webp",
+          "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
           "width": 512,
           "height": 512,
           ...imageObjectLicensing,
-          "creditText": "Card Rummy logo"
+          "creditText": "3 Patti Ludo logo"
         },
         "sameAs": [
           "https://www.facebook.com/share/1at8tjJcje/"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
-          "email": "support@cardrummyapp.com.pk",
+          "email": "support@3pattiludo.net.pk",
           "contactType": "Customer Support",
           "areaServed": "PK"
         }
       },
       {
         "@type": "SoftwareApplication",
-        "name": "Card Rummy",
+        "name": "3 Patti Ludo",
         "operatingSystem": "Android 5.0+",
         "applicationCategory": "GameApplication",
-        "image": "https://cardrummyapp.com.pk/card-rummy.webp",
-        "logo": "https://cardrummyapp.com.pk/card-rummy.webp",
+        "image": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.5",
@@ -172,19 +172,19 @@ export default function Home() {
           "price": "0",
           "priceCurrency": "PKR"
         },
-        "downloadUrl": "https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689",
-        "softwareVersion": "V1.231",
+        "downloadUrl": "https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000",
+        "softwareVersion": "v1.230(1)",
         "fileSize": "49MB",
-        "description": "Card Rummy is Pakistan's most popular online card gaming app where players earn real money by playing Teen Patti, Rummy, Dragon vs Tiger, Andar Bahar, and more. It supports fast deposits and withdrawals via JazzCash and EasyPaisa, offers daily bonuses and VIP rewards, and has over 500,000 active players across Pakistan.",
+        "description": "3 Patti Ludo is Pakistan's most popular online card gaming app where players earn real money by playing Teen Patti, Rummy, Dragon vs Tiger, Andar Bahar, and more. It supports fast deposits and withdrawals via JazzCash and EasyPaisa, offers daily bonuses and VIP rewards, and has over 500,000 active players across Pakistan.",
         "screenshot": [
-          "https://cardrummyapp.com.pk/card-rummy.webp",
-          "https://cardrummyapp.com.pk/card-rummy-game-interface.webp",
-          "https://cardrummyapp.com.pk/card-rummy-games.webp",
-          "https://cardrummyapp.com.pk/card-rummy-earn-bonus.webp"
+          "https://3pattiludo.net.pk/3-patti-ludo.webp",
+          "https://3pattiludo.net.pk/3-patti-ludo-game.webp",
+          "https://3pattiludo.net.pk/3-patti-ludo-pakistan.webp",
+          "https://3pattiludo.net.pk/3-patti-ludo-user-bonus-register.webp"
         ],
         "author": {
           "@type": "Organization",
-          "name": "Card Rummy"
+          "name": "3 Patti Ludo"
         }
       },
       {
@@ -192,90 +192,90 @@ export default function Home() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What is Card Rummy?",
+            "name": "What is 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card Rummy is Pakistan's premier online card game platform where you can play Teen Patti, Rummy, Dragon vs Tiger, and many other exciting casino games. Card Rummy offers real cash rewards with fast withdrawals via JazzCash and EasyPaisa."
+              "text": "3 Patti Ludo is Pakistan's premier online card game platform where you can play Teen Patti, Rummy, Dragon vs Tiger, and many other exciting casino games. 3 Patti Ludo offers real cash rewards with fast withdrawals via JazzCash and EasyPaisa."
             }
           },
           {
             "@type": "Question",
-            "name": "How to download Card Rummy?",
+            "name": "How to download 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can download Card Rummy APK from the official website cardrummyapp.com.pk. The app is available for Android devices and can be installed directly by downloading the APK file."
+              "text": "You can download 3 Patti Ludo APK from the official website 3pattiludo.net.pk. The app is available for Android devices and can be installed directly by downloading the APK file."
             }
           },
           {
             "@type": "Question",
-            "name": "How to download Card Rummy app for Android?",
+            "name": "How to download 3 Patti Ludo app for Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "To download the Card Rummy app for Android, visit cardrummyapp.com.pk, click the download button, enable Unknown Sources in your settings, and install the APK file. The Card Rummy game is free to download and works on Android 5.0 or higher."
+              "text": "To download the 3 Patti Ludo app for Android, visit 3pattiludo.net.pk, click the download button, enable Unknown Sources in your settings, and install the APK file. The 3 Patti Ludo game is free to download and works on Android 5.0 or higher."
             }
           },
           {
             "@type": "Question",
-            "name": "Is Card Rummy safe and legal?",
+            "name": "Is 3 Patti Ludo safe and legal?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, Card Rummy is safe to use with secure data protection. The platform uses encrypted transactions and protects user privacy. However, legality depends on local laws, so always check your region's regulations."
+              "text": "Yes, 3 Patti Ludo is safe to use with secure data protection. The platform uses encrypted transactions and protects user privacy. However, legality depends on local laws, so always check your region's regulations."
             }
           },
           {
             "@type": "Question",
-            "name": "How to earn money on Card Rummy?",
+            "name": "How to earn money on 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can earn money on Card Rummy by playing games like Teen Patti, Rummy, and Dragon vs Tiger. The platform offers welcome bonuses, daily rewards, referral commissions, and deposit bonuses to help you start earning."
+              "text": "You can earn money on 3 Patti Ludo by playing games like Teen Patti, Rummy, and Dragon vs Tiger. The platform offers welcome bonuses, daily rewards, referral commissions, and deposit bonuses to help you start earning."
             }
           },
           {
             "@type": "Question",
-            "name": "How to withdraw money from Card Rummy?",
+            "name": "How to withdraw money from 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can withdraw money from Card Rummy using JazzCash or EasyPaisa. Go to the Wallet section, click Withdrawal, choose your payment method, enter the amount and account details, then confirm. Withdrawals are processed quickly."
+              "text": "You can withdraw money from 3 Patti Ludo using JazzCash or EasyPaisa. Go to the Wallet section, click Withdrawal, choose your payment method, enter the amount and account details, then confirm. Withdrawals are processed quickly."
             }
           },
           {
             "@type": "Question",
-            "name": "What games are available on Card Rummy?",
+            "name": "What games are available on 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card Rummy offers multiple games including Teen Patti, Classic Rummy, Dragon vs Tiger, Andar Bahar, Poker, and various slot games. All games are available 24/7 with real cash prizes."
+              "text": "3 Patti Ludo offers multiple games including Teen Patti, Classic Rummy, Dragon vs Tiger, Andar Bahar, Poker, and various slot games. All games are available 24/7 with real cash prizes."
             }
           },
           {
             "@type": "Question",
-            "name": "How long do Card Rummy withdrawals take?",
+            "name": "How long do 3 Patti Ludo withdrawals take?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card Rummy withdrawals through JazzCash and EasyPaisa are processed within 5-30 minutes. The platform offers fast, secure withdrawals with no hidden fees."
+              "text": "3 Patti Ludo withdrawals through JazzCash and EasyPaisa are processed within 5-30 minutes. The platform offers fast, secure withdrawals with no hidden fees."
             }
           },
           {
             "@type": "Question",
-            "name": "What is the minimum withdrawal on Card Rummy?",
+            "name": "What is the minimum withdrawal on 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The minimum withdrawal amount on Card Rummy depends on your payment method. Generally, you can withdraw as low as PKR 500 via JazzCash or EasyPaisa."
+              "text": "The minimum withdrawal amount on 3 Patti Ludo depends on your payment method. Generally, you can withdraw as low as PKR 500 via JazzCash or EasyPaisa."
             }
           },
           {
             "@type": "Question",
-            "name": "How do I contact Card Rummy customer support?",
+            "name": "How do I contact 3 Patti Ludo customer support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can contact Card Rummy customer support via 24/7 live chat within the app, email at support@cardrummyapp.com.pk, or through WhatsApp. Support team responds quickly to all queries."
+              "text": "You can contact 3 Patti Ludo customer support via 24/7 live chat within the app, email at support@3pattiludo.net.pk, or through WhatsApp. Support team responds quickly to all queries."
             }
           },
           {
             "@type": "Question",
-            "name": "What bonuses does Card Rummy offer?",
+            "name": "What bonuses does 3 Patti Ludo offer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Card Rummy offers welcome bonuses for new users, daily login bonuses, deposit bonuses, referral bonuses, and recharge rebates. Special VIP bonuses are available for high-volume players."
+              "text": "3 Patti Ludo offers welcome bonuses for new users, daily login bonuses, deposit bonuses, referral bonuses, and recharge rebates. Special VIP bonuses are available for high-volume players."
             }
           }
         ]
@@ -299,7 +299,7 @@ export default function Home() {
           <div className="md:w-1/2 space-y-6">
             <div className="space-y-4">
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold">
-                <span className="text-white">Card Rummy</span>
+                <span className="text-white">3 Patti Ludo</span>
               </h1>
               <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold">
                 <span className="text-[#FFA500]">Download APK & Play</span>{' '}
@@ -308,7 +308,7 @@ export default function Home() {
             </div>
             
             <p className="text-lg text-gray-300 leading-relaxed" style={{ contain: 'layout style', minHeight: '120px', display: 'block' }}>
-              <Link href="/" className="text-accent hover:underline">Card Rummy</Link> is Pakistan's premier online card game platform, where you can play more than 30+ exciting casino games. Card Rummy offers the best card gaming experience with attractive graphics, smooth gameplay, and real cash rewards. So download now, start playing, and win real money with fast withdrawals via JazzCash and Easy Paisa.
+              <Link href="/" className="text-accent hover:underline">3 Patti Ludo</Link> is Pakistan's premier online card game platform, where you can play more than 30+ exciting casino games. 3 Patti Ludo offers the best card gaming experience with attractive graphics, smooth gameplay, and real cash rewards. So download now, start playing, and win real money with fast withdrawals via JazzCash and Easy Paisa.
             </p>
 
             {/* Download Button */}
@@ -353,13 +353,13 @@ export default function Home() {
             itemScope
             itemType="https://schema.org/ImageObject"
           >
-            <meta itemProp="name" content="Card Rummy" />
-            <meta itemProp="description" content="Card Rummy - Pakistan's #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger. Download Card Rummy APK for Android." />
-            <meta itemProp="url" content="https://cardrummyapp.com.pk/card-rummy.webp" />
+            <meta itemProp="name" content="3 Patti Ludo" />
+            <meta itemProp="description" content="3 Patti Ludo - Pakistan's #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger. Download 3 Patti Ludo APK for Android." />
+            <meta itemProp="url" content="https://3pattiludo.net.pk/3-patti-ludo.webp" />
             <Image
-              src="/card-rummy.webp"
-              alt="Card Rummy – Pakistan's #1 Card Game App"
-              title="Card Rummy – Download & Play Teen Patti, Rummy, Dragon vs Tiger"
+              src="/3-patti-ludo.webp"
+              alt="3 Patti Ludo – Pakistan's #1 Card Game App"
+              title="3 Patti Ludo – Download & Play Teen Patti, Rummy, Dragon vs Tiger"
               width={320}
               height={320}
               className="object-contain drop-shadow-2xl w-[260px] h-[260px] md:w-[320px] md:h-[320px]"
@@ -369,7 +369,7 @@ export default function Home() {
               sizes="(max-width: 768px) 260px, 320px"
               itemProp="image"
             />
-            <figcaption className="sr-only">Card Rummy – Pakistan&apos;s #1 card game app. Download the APK and play Teen Patti, Rummy, Dragon vs Tiger. Win real cash via JazzCash &amp; EasyPaisa.</figcaption>
+            <figcaption className="sr-only">3 Patti Ludo – Pakistan&apos;s #1 card game app. Download the APK and play Teen Patti, Rummy, Dragon vs Tiger. Win real cash via JazzCash &amp; EasyPaisa.</figcaption>
           </figure>
         </div>
       </section>
@@ -383,11 +383,11 @@ export default function Home() {
               <tbody className="divide-y divide-gray-800">
                 <tr className="bg-[#0a1029]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">App Name</td>
-                  <td className="py-4 px-6 text-left text-white">Card Rummy</td>
+                  <td className="py-4 px-6 text-left text-white">3 Patti Ludo</td>
                 </tr>
                 <tr className="bg-[#06091F]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Developer</td>
-                  <td className="py-4 px-6 text-left text-white">eriocardrummy dev</td>
+                  <td className="py-4 px-6 text-left text-white">3 Patti Ludo</td>
                 </tr>
                 <tr className="bg-[#0a1029]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Category</td>
@@ -399,7 +399,7 @@ export default function Home() {
                 </tr>
                 <tr className="bg-[#0a1029]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Latest Version</td>
-                  <td className="py-4 px-6 text-left text-white">V1.231</td>
+                  <td className="py-4 px-6 text-left text-white">v1.230(1)</td>
                 </tr>
                 <tr className="bg-[#06091F]/50">
                   <td className="py-4 px-6 text-left font-medium text-white">Required OS</td>
@@ -437,39 +437,39 @@ export default function Home() {
           <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">Overview</h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              This app is divided into various sections, including card games, slots, poker, and many others, making it easy to find games that you want to play. CardRummy is designed with modern graphics, smooth gameplay, and an easy interface that makes this platform more suitable for both beginners and experienced players. This app also offers you great and interesting services, allowing you to earn significant money even by investing a small amount. You can also win real cash rewards or bonuses for free. So, download the game, and start playing your favorite games to earn real cash for free.
+              This app is divided into various sections, including card games, slots, poker, and many others, making it easy to find games that you want to play. 3 Patti Ludo is designed with modern graphics, smooth gameplay, and an easy interface that makes this platform more suitable for both beginners and experienced players. This app also offers you great and interesting services, allowing you to earn significant money even by investing a small amount. You can also win real cash rewards or bonuses for free. So, download the game, and start playing your favorite games to earn real cash for free.
             </p>
           </div>
         </div>
       </section>
 
-      {/* What is Card Rummy Section */}
-      <section id="what-is-card-rummy" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+      {/* What is 3 Patti Ludo Section */}
+      <section id="what-is-3-patti-ludo" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">What is Card Rummy?</h2>
+          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">What is 3 Patti Ludo?</h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              Card Rummy is Pakistan's most popular online card game platform that combines classic card games like Teen Patti and Rummy with modern gaming technology. When people search for "Card Rummy", they're looking for a trusted platform to play card games and earn real money. Card Rummy delivers exactly that - a safe, secure, and exciting gaming experience where you can play different card games to earn money. It has become the go-to platform for card game enthusiasts in Pakistan who want to enjoy beautiful design, simple settings, classic themes, and easy gameplay options.
+              3 Patti Ludo is Pakistan's most popular online card game platform that combines classic card games like Teen Patti and Rummy with modern gaming technology. When people search for "3 Patti Ludo", they're looking for a trusted platform to play card games and earn real money. 3 Patti Ludo delivers exactly that - a safe, secure, and exciting gaming experience where you can play different card games to earn money. It has become the go-to platform for card game enthusiasts in Pakistan who want to enjoy beautiful design, simple settings, classic themes, and easy gameplay options.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              The Card Rummy platform allows you to withdraw your winnings or deposit money anytime using local payment methods like JazzCash and EasyPaisa. When you complete your deposit, you receive a deposit bonus as well. With its attractive visuals, user-friendly design, and exciting offers, Card Rummy stands out as one of the most enjoyable and engaging casino-style card games available in Pakistan today.
+              The 3 Patti Ludo platform allows you to withdraw your winnings or deposit money anytime using local payment methods like JazzCash and EasyPaisa. When you complete your deposit, you receive a deposit bonus as well. With its attractive visuals, user-friendly design, and exciting offers, 3 Patti Ludo stands out as one of the most enjoyable and engaging casino-style card games available in Pakistan today.
             </p>
           </div>
         </div>
       </section>
 
-      {/* Why Card Rummy Popular Section */}
-      <section id="why-card-rummy-popular" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+      {/* Why 3 Patti Ludo Popular Section */}
+      <section id="why-3-patti-ludo-popular" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">Why Card Rummy Game so Popular?</h2>
+          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">Why 3 Patti Ludo Game so Popular?</h2>
           <div className="space-y-6">
             <p className="text-gray-300 leading-relaxed">
-              The 3 Patti Card Rummy game is very popular because it allows you to earn real money while having fun. It is easy to play because it provides you with simple rules that are very easy to understand, especially for beginners. The design of this app is very beautiful and colorful, which gives you a real casino experience on your device. Players love this app because you can withdraw and deposit money easily through Easypaisa and Jazzcash without facing any delays.
+              The 3 Patti Ludo game is very popular because it allows you to earn real money while having fun. It is easy to play because it provides you with simple rules that are very easy to understand, especially for beginners. The design of this app is very beautiful and colorful, which gives you a real casino experience on your device. Players love this app because you can withdraw and deposit money easily through Easypaisa and Jazzcash without facing any delays.
             </p>
 
             <p className="text-gray-300 leading-relaxed">
-              It also includes many exciting games such as Teen Patti, Dragon vs Tiger, Poker, Rummy, and Slots, so that you never feel bored. The other main reason for the popularity of 3 Patti Card Rummy is its daily bonus and rewards that help you earn coins and extra cash. It is very safe and secure and can protect your personal details or money, and work smoothly even on low-storage devices.
+              It also includes many exciting games such as Teen Patti, Dragon vs Tiger, Poker, Rummy, and Slots, so that you never feel bored. The other main reason for the popularity of 3 Patti Ludo is its daily bonus and rewards that help you earn coins and extra cash. It is very safe and secure and can protect your personal details or money, and work smoothly even on low-storage devices.
             </p>
           </div>
         </div>
@@ -478,13 +478,13 @@ export default function Home() {
       {/* How to Start Section */}
       <section id="how-to-start" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">How Can We Start with Card Rummy?</h2>
+          <h2 className="text-3xl font-bold mb-8 text-[#FFA500]">How Can We Start with 3 Patti Ludo?</h2>
           <div className="space-y-4">
-            <p className="text-gray-300 leading-relaxed">To start the CardRummy game, follow the given steps:</p>
+            <p className="text-gray-300 leading-relaxed">To start the 3 Patti Ludo game, follow the given steps:</p>
             <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-              <li>Firstly, open the official website of 3 Patti Card Rummy and <a href="https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the APK file</a> to your device.</li>
+              <li>Firstly, open the official website of 3 Patti Ludo and <a href="https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">download the APK file</a> to your device.</li>
               <li>Once downloaded then click on the downloaded APK file to start the installation by allowing the Unknown Sources.</li>
-              <li>Once installation is complete, click on it to open the 3 Patti Card Rummy app.</li>
+              <li>Once installation is complete, click on it to open the 3 Patti Ludo app.</li>
               <li>When the app opens then log in with your mobile number or just play as a guest.</li>
               <li>When you log in, you will get free chips or welcome bonuses to start playing the game.</li>
               <li>Choose a table or game that you want to play, and start enjoying the game.</li>
@@ -496,15 +496,15 @@ export default function Home() {
       {/* Game Screenshots Section */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-[#06091F] rounded-xl p-8">
-          <h2 className="text-4xl font-bold mb-12 text-[#FFA500] text-center">Card Rummy App Screenshots</h2>
+          <h2 className="text-4xl font-bold mb-12 text-[#FFA500] text-center">3 Patti Ludo App Screenshots</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
             {/* Main Game Interface */}
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-game-interface.webp"
-                  alt="Card Rummy Game Interface"
+                  src="/3-patti-ludo-game.webp"
+                  alt="3 Patti Ludo Game Interface"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -519,8 +519,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-games.webp"
-                  alt="Card Rummy Games Collection"
+                  src="/3-patti-ludo-pakistan.webp"
+                  alt="3 Patti Ludo Games Collection"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -535,8 +535,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-earn-bonus.webp"
-                  alt="Card Rummy Bonuses & Rewards"
+                  src="/3-patti-ludo-user-bonus-register.webp"
+                  alt="3 Patti Ludo Bonuses & Rewards"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -551,8 +551,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-add-money.webp"
-                  alt="Card Rummy Deposit Money"
+                  src="/3-patti-ludo-deposit-money.webp"
+                  alt="3 Patti Ludo Deposit Money"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -567,8 +567,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-withdraw-money.webp"
-                  alt="Card Rummy Withdraw Money"
+                  src="/3-patti-ludo-withdraw-money.webp"
+                  alt="3 Patti Ludo Withdraw Money"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -583,8 +583,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-refer-and-earn.webp"
-                  alt="Card Rummy Refer and Earn"
+                  src="/3-patti-ludo-refer-and-earn.webp"
+                  alt="3 Patti Ludo Refer and Earn"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -599,8 +599,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-recharge-rebate.webp"
-                  alt="Card Rummy Recharge Rebate"
+                  src="/3-patti-ludo-user-bonus-register.webp"
+                  alt="3 Patti Ludo Recharge Rebate"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -615,8 +615,8 @@ export default function Home() {
             <div className="w-full">
               <div className="rounded-lg overflow-hidden shadow-2xl">
                 <Image
-                  src="/card-rummy-bind-mail.webp"
-                  alt="Card Rummy Bind Email"
+                  src="/3-patti-ludo-bind-mail-account.webp"
+                  alt="3 Patti Ludo Bind Email"
                   width={400}
                   height={711}
                   className="w-full h-auto"
@@ -631,17 +631,17 @@ export default function Home() {
       </section>
 
       {/* Features Section */}
-      <section id="card-rummy-features" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+      <section id="3-patti-ludo-features" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Top Features of Card Rummy</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Top Features of 3 Patti Ludo</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">1: Real Money Earning</h3>
-            <p className="text-gray-300">Card Rummy allows you to earn real cash rewards just by playing the game that you want to play or like. Whether you enjoy teen patti, poker, or rummy, every match provides you with a chance to win money. This app directly transfers your earnings through the local and easy payment methods safely.</p>
+            <p className="text-gray-300">3 Patti Ludo allows you to earn real cash rewards just by playing the game that you want to play or like. Whether you enjoy teen patti, poker, or rummy, every match provides you with a chance to win money. This app directly transfers your earnings through the local and easy payment methods safely.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">2: Easy Withdraw & Deposit</h3>
-            <p className="text-gray-300">With 3 Patti Card Rummy, you can manage your money in a super simple or fast way. With just a few steps, you can withdraw or deposit money anytime using local payment methods, such as JazzCash or EasyPaisa. It also ensures you have secure and quick transactions without any delays.</p>
+            <p className="text-gray-300">With 3 Patti Ludo, you can manage your money in a super simple or fast way. With just a few steps, you can withdraw or deposit money anytime using local payment methods, such as JazzCash or EasyPaisa. It also ensures you have secure and quick transactions without any delays.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">3: Attractive Interface</h3>
@@ -649,7 +649,7 @@ export default function Home() {
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">4: Popular Games</h3>
-            <p className="text-gray-300">3 Card Rummy provides you with a wide variety of famous games in one app so that you can enjoy dragon vs tiger, poker, slots, and many other exciting options. Each game of this app has simple rules that make it perfect for both beginners and experienced players.</p>
+            <p className="text-gray-300">3 3 Patti Ludo provides you with a wide variety of famous games in one app so that you can enjoy dragon vs tiger, poker, slots, and many other exciting options. Each game of this app has simple rules that make it perfect for both beginners and experienced players.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">5: Daily Bonus</h3>
@@ -657,7 +657,7 @@ export default function Home() {
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">6: Referral Earning</h3>
-            <p className="text-gray-300">3 Patti Card Rummy offers you a referral program where you can earn money without playing games. You just need to share your referral link with your friends and invite them to join. When they start playing games, you receive a commission automatically.</p>
+            <p className="text-gray-300">3 Patti Ludo offers you a referral program where you can earn money without playing games. You just need to share your referral link with your friends and invite them to join. When they start playing games, you receive a commission automatically.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">7: Fast Performance</h3>
@@ -665,11 +665,11 @@ export default function Home() {
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">8: Safe & Secure Platform</h3>
-            <p className="text-gray-300">In 3Patti Card Rummy, your privacy and money are completely safe because it uses a secure payment method and data protection system that keeps everything private. This app is trusted by thousands of players for its reliability.</p>
+            <p className="text-gray-300">In 3Patti 3 Patti Ludo, your privacy and money are completely safe because it uses a secure payment method and data protection system that keeps everything private. This app is trusted by thousands of players for its reliability.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">9: Free to Play</h3>
-            <p className="text-gray-300">3 Patti Card Rummy is free to download and does not ask for any registration fees. Through this feature, you can start playing games quickly with free chips that are given by the app. This feature is a perfect choice, especially for beginners.</p>
+            <p className="text-gray-300">3 Patti Ludo is free to download and does not ask for any registration fees. Through this feature, you can start playing games quickly with free chips that are given by the app. This feature is a perfect choice, especially for beginners.</p>
           </div>
           <div className="bg-secondary px-8 py-8 rounded-lg card-glow">
             <h3 className="text-xl font-semibold mb-3 text-accent">10: 24/7 Support</h3>
@@ -680,9 +680,9 @@ export default function Home() {
       </section>
 
       {/* Available Games Section */}
-      <section id="card-rummy-games" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+      <section id="3-patti-ludo-games" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Best Games to Play on Card Rummy</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Best Games to Play on 3 Patti Ludo</h2>
           
           <div className="mb-8">
             <h3 className="text-2xl font-semibold mb-4 text-[#FFA500]">1: Multiplayer Games</h3>
@@ -777,9 +777,9 @@ export default function Home() {
       </section>
 
       {/* Bonuses Section */}
-      <section id="card-rummy-bonuses" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+      <section id="3-patti-ludo-bonuses" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Benefits for New Players by Joining Card Rummy</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Benefits for New Players by Joining 3 Patti Ludo</h2>
         
         {/* New Player Welcome Bonus */}
         <div className="mb-8">
@@ -808,7 +808,7 @@ export default function Home() {
         {/* Recharge Rebate */}
         <div className="mb-8">
           <h3 className="text-xl font-semibold mb-4 text-[#FFA500]">2: Recharge Rebate</h3>
-          <p className="text-gray-300 mb-4">3 Patti Card Rummy game is also offering huge recharge rebate bonuses for every player when they deposit an amount.</p>
+          <p className="text-gray-300 mb-4">3 Patti Ludo game is also offering huge recharge rebate bonuses for every player when they deposit an amount.</p>
           <div className="overflow-x-auto">
             <table className="min-w-full divide-y divide-gray-800 rounded-lg overflow-hidden">
               <thead className="bg-[#0a1029]">
@@ -863,20 +863,20 @@ export default function Home() {
       {/* Download Instructions */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Download Card Rummy APK Latest Version For Android?</h2>
-          <p className="text-gray-300 mb-4">To download the latest version of Card Rummy APK for Android devices, follow the given steps:</p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Download 3 Patti Ludo APK Latest Version For Android?</h2>
+          <p className="text-gray-300 mb-4">To download the latest version of 3 Patti Ludo APK for Android devices, follow the given steps:</p>
           <div className="mb-8">
           <ol className="list-decimal pl-5 space-y-3 text-gray-300">
             <li>First, you open the browser on your Android device and click on the search bar.</li>
-            <li>In the search bar, type the latest version of Card Rummy and visit the trusted website.</li>
+            <li>In the search bar, type the latest version of 3 Patti Ludo and visit the trusted website.</li>
             <li>On the trusted website, click on the Download button to start downloading.</li>
             <li>Now wait a few seconds to complete the downloading process.</li>
             <li>Once complete, that file will be saved in the Download Folder of the device.</li>
           </ol>
         </div>
         
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Installation Guide for Card Rummy APK</h2>
-        <p className="text-gray-300 mb-4">After downloading to installing the Card Rummy APK, follow the given steps:</p>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Installation Guide for 3 Patti Ludo APK</h2>
+        <p className="text-gray-300 mb-4">After downloading to installing the 3 Patti Ludo APK, follow the given steps:</p>
         <div className="mb-8">
           <ol className="list-decimal pl-5 space-y-3 text-gray-300">
             <li>To start installation, your device grants permission to install unknown sources.</li>
@@ -918,13 +918,13 @@ export default function Home() {
       {/* Account Creation */}
       <section id="register-login" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Register & Login on Card Rummy?</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Register & Login on 3 Patti Ludo?</h2>
           
           <h3 className="text-xl font-semibold mb-4 text-[#FFA500]">1: Register Method</h3>
-          <p className="text-gray-300 mb-4">To register the account on Card Rummy, follow the given steps:</p>
+          <p className="text-gray-300 mb-4">To register the account on 3 Patti Ludo, follow the given steps:</p>
           <div className="mb-8">
           <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-            <li>Firstly, open the Card Rummy app on your device.</li>
+            <li>Firstly, open the 3 Patti Ludo app on your device.</li>
             <li>On the homescreen, click on the Register or Sign Up option.</li>
             <li>Now, enter your valid mobile number or email address.</li>
             <li>Set a strong password that can never be accessed easily.</li>
@@ -937,7 +937,7 @@ export default function Home() {
           <p className="text-gray-300 mb-4">After registration, the next step is to log account for Follow the given steps:</p>
           <div className="space-y-4">
           <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-            <li>Open the Card Rummy app on your device.</li>
+            <li>Open the 3 Patti Ludo app on your device.</li>
             <li>Click on the Login button on the homescreen.</li>
             <li>Enter your registered mobile number, email, or password.</li>
             <li>Make sure that your entered details are correct.</li>
@@ -952,7 +952,7 @@ export default function Home() {
       {/* Payment Methods Section */}
       <section id="deposit-withdraw" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Ways to Deposit & Withdraw Money in Card Rummy</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Ways to Deposit & Withdraw Money in 3 Patti Ludo</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
             <div className="bg-[#0A1029] p-6 rounded-lg">
@@ -976,9 +976,9 @@ export default function Home() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="bg-secondary rounded-xl p-8">
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Deposit Money?</h2>
-            <p className="text-gray-300 mb-4">To deposit money in Card Rummy, follow the given steps:</p>
+            <p className="text-gray-300 mb-4">To deposit money in 3 Patti Ludo, follow the given steps:</p>
                 <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-              <li>First, open the Card Rummy app on your device and log in.</li>
+              <li>First, open the 3 Patti Ludo app on your device and log in.</li>
               <li>Now, click on the Wallet option that is available on the homescreen.</li>
               <li>In this wallet section, click on the Deposit option.</li>
               <li>Choose a payment method that you want to use.</li>
@@ -989,9 +989,9 @@ export default function Home() {
               </div>
           <div className="bg-secondary rounded-xl p-8">
             <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Withdraw Money?</h2>
-            <p className="text-gray-300 mb-4">To withdraw money in Card Rummy, follow the given steps:</p>
+            <p className="text-gray-300 mb-4">To withdraw money in 3 Patti Ludo, follow the given steps:</p>
                 <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-              <li>Open the Card Rummy app and log in to your account.</li>
+              <li>Open the 3 Patti Ludo app and log in to your account.</li>
               <li>Click on the Wallet option that is available on the main screen.</li>
               <li>In the wallet section, click on the Withdrawal option.</li>
               <li>Choose your payment method, like JazzCash, EasyPaisa, or Bank Card.</li>
@@ -1008,11 +1008,11 @@ export default function Home() {
       {/* Tips and Tricks */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Tips & Tricks to Earn Maximum on Teen Patti Card Rummy Game</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Tips & Tricks to Earn Maximum on Teen Patti 3 Patti Ludo Game</h2>
           <div className="space-y-4">
           <ul className="list-disc pl-5 space-y-3 text-gray-300">
             <li><strong>Start with Small Bets:</strong> Always start a game with a small investment because it will help you to understand the game rules and overcome the risk of losing money. When you become confident, then increase your bet.</li>
-            <li><strong>Use Bonuses Wisely:</strong> Card Rummy offers you daily login bonuses, referral bonuses, or deposit rewards. It helps you to play more games without spending your one money or earning extra money.</li>
+            <li><strong>Use Bonuses Wisely:</strong> 3 Patti Ludo offers you daily login bonuses, referral bonuses, or deposit rewards. It helps you to play more games without spending your one money or earning extra money.</li>
             <li><strong>Play Popular Games:</strong> Focus on high-earning games such as Dragon vs Tiger or Teen Patti Classic that provide you with higher winning chances, and also attract players with better opportunities to earn.</li>
             <li><strong>Invite Friends:</strong> Use the referral link system to invite friends every time your friends join, and then you can earn commission. The more friends you invite, the higher you can become.</li>
             <li><strong>Stay Active Daily:</strong> Regularly log in to the app to collect the daily rewards or spin bonuses. Always stay active because it will increase your bonus balance or improve your chances of winning big.</li>
@@ -1020,7 +1020,7 @@ export default function Home() {
             <li><strong>Learn from Practice Mode:</strong> Before playing games with real money, try the free or demo mode as practice. This helps you to understand the gameplay easily and develop the winning strategies without any risk.</li>
             <li><strong>Keep the Emotions in Control:</strong> Never play games with frustration or greed. Always stay calm or make smart decisions during the game because it helps you to avoid unnecessary losses.</li>
             <li><strong>With Expert Players:</strong> Observe how other players make the moves. Through this, you can learn new techniques or strategies and timing from them to improve your skills.</li>
-            <li><strong>Avoid Fake Apps:</strong> Always download the original Card Rummy app through official or trusted sources because fake links or websites can steal your personal data or money.</li>
+            <li><strong>Avoid Fake Apps:</strong> Always download the original 3 Patti Ludo app through official or trusted sources because fake links or websites can steal your personal data or money.</li>
           </ul>
           </div>
         </div>
@@ -1029,7 +1029,7 @@ export default function Home() {
       {/* What's New Section */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">What's New in the Latest Version of the Card Rummy?</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">What's New in the Latest Version of the 3 Patti Ludo?</h2>
           <div className="space-y-4">
             <ol className="list-decimal pl-5 space-y-3 text-gray-300">
               <li>In the latest version, the game looks better with improved graphics and smooth animations.</li>
@@ -1050,7 +1050,7 @@ export default function Home() {
       {/* Pros and Cons */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Pros & Cons of using Card Rummy</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Pros & Cons of using 3 Patti Ludo</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div>
             <h3 className="text-xl font-semibold mb-3 text-[#FFA500]">Pros</h3>
@@ -1087,10 +1087,10 @@ export default function Home() {
       {/* About Safety Section */}
       <section id="safety-security" className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">About the Safety & Security of the Card Rummy</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">About the Safety & Security of the 3 Patti Ludo</h2>
           <div className="space-y-4">
             <p className="text-gray-300 leading-relaxed">
-              Card Rummy is an online gaming platform that provides you with a safe and secure environment. It uses basic security features such as data encryption or SSL certificates that can protect your information. This app also supports local payment options such as JazzCash or Easy Paisa, which can make the transactions safer and secure. However, this app is not officially available on the Google Play Store and may come with some risks, such as malware or scams. So, it is important to make sure that you can download it from official, safe, and secure sources. Always avoid sharing your sensitive personal information or banking details.
+              3 Patti Ludo is an online gaming platform that provides you with a safe and secure environment. It uses basic security features such as data encryption or SSL certificates that can protect your information. This app also supports local payment options such as JazzCash or Easy Paisa, which can make the transactions safer and secure. However, this app is not officially available on the Google Play Store and may come with some risks, such as malware or scams. So, it is important to make sure that you can download it from official, safe, and secure sources. Always avoid sharing your sensitive personal information or banking details.
             </p>
           </div>
         </div>
@@ -1099,13 +1099,13 @@ export default function Home() {
       {/* Contact Support Section */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How Can We Contact the Card Rummy?</h2>
-          <p className="text-gray-300 mb-6">To contact the customer support team of Card Rummy, you can use the given methods:</p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How Can We Contact the 3 Patti Ludo?</h2>
+          <p className="text-gray-300 mb-6">To contact the customer support team of 3 Patti Ludo, you can use the given methods:</p>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-[#0A1029] p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-3 text-[#FFA500]">Live Chat</h3>
-              <p className="text-gray-300">Card Rummy provides you with a live chat feature inside the app so that you can directly talk to the support team if you face any problems. Whether you face any issue like playing or using the app, this team responds to you quickly and helps you solve your issues in real time. Live chat is the fastest way to get support without leaving the app.</p>
+              <p className="text-gray-300">3 Patti Ludo provides you with a live chat feature inside the app so that you can directly talk to the support team if you face any problems. Whether you face any issue like playing or using the app, this team responds to you quickly and helps you solve your issues in real time. Live chat is the fastest way to get support without leaving the app.</p>
             </div>
             <div className="bg-[#0A1029] p-6 rounded-lg">
               <h3 className="text-xl font-semibold mb-3 text-[#FFA500]">WhatsApp</h3>
@@ -1126,7 +1126,7 @@ export default function Home() {
         <div className="space-y-4">
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              What is Card Rummy and how does it work?
+              What is 3 Patti Ludo and how does it work?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1134,13 +1134,13 @@ export default function Home() {
               </span>
             </summary>
             <div className="p-4 pt-0 text-gray-300 border-t border-gray-700/50">
-              Card Rummy is Pakistan's premier online card game platform where you can play Teen Patti, Rummy, Dragon vs Tiger, and many other exciting casino games. You can play Card Rummy without depositing money by using free bonuses like the Welcome Bonus and Referral Commission. Card Rummy offers real cash rewards with fast withdrawals via JazzCash and EasyPaisa.
+              3 Patti Ludo is Pakistan's premier online card game platform where you can play Teen Patti, Rummy, Dragon vs Tiger, and many other exciting casino games. You can play 3 Patti Ludo without depositing money by using free bonuses like the Welcome Bonus and Referral Commission. 3 Patti Ludo offers real cash rewards with fast withdrawals via JazzCash and EasyPaisa.
             </div>
           </details>
 
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              How to download Card Rummy APK?
+              How to download 3 Patti Ludo APK?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1148,13 +1148,13 @@ export default function Home() {
               </span>
             </summary>
             <div className="p-4 pt-0 text-gray-300 border-t border-gray-700/50">
-              To download Card Rummy APK, visit cardrummyapp.com.pk and click the download button. The Card Rummy APK file will be saved to your device. Enable "Install from Unknown Sources" in your Android settings, then open the downloaded file to install Card Rummy.
+              To download 3 Patti Ludo APK, visit 3pattiludo.net.pk and click the download button. The 3 Patti Ludo APK file will be saved to your device. Enable "Install from Unknown Sources" in your Android settings, then open the downloaded file to install 3 Patti Ludo.
             </div>
           </details>
 
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              What makes Card Rummy different from other card games?
+              What makes 3 Patti Ludo different from other card games?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1162,13 +1162,13 @@ export default function Home() {
               </span>
             </summary>
             <div className="p-4 pt-0 text-gray-300 border-t border-gray-700/50">
-              Card Rummy stands out with its simple design, fast transactions via JazzCash and EasyPaisa, exciting games like Teen Patti and Rummy, daily bonuses, and secure platform. Card Rummy offers the best card gaming experience in Pakistan with real cash rewards.
+              3 Patti Ludo stands out with its simple design, fast transactions via JazzCash and EasyPaisa, exciting games like Teen Patti and Rummy, daily bonuses, and secure platform. 3 Patti Ludo offers the best card gaming experience in Pakistan with real cash rewards.
             </div>
           </details>
 
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              Is Card Rummy safe and legal to use?
+              Is 3 Patti Ludo safe and legal to use?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1176,7 +1176,7 @@ export default function Home() {
               </span>
             </summary>
             <div className="p-4 pt-0 text-gray-300 border-t border-gray-700/50">
-              Yes, Card Rummy is safe to use with secure data encryption and privacy protection. Card Rummy ensures your personal information and transactions are protected. However, the legality of online gaming depends on your local laws, so always check your region's regulations before playing Card Rummy.
+              Yes, 3 Patti Ludo is safe to use with secure data encryption and privacy protection. 3 Patti Ludo ensures your personal information and transactions are protected. However, the legality of online gaming depends on your local laws, so always check your region's regulations before playing 3 Patti Ludo.
             </div>
           </details>
 
@@ -1196,7 +1196,7 @@ export default function Home() {
 
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              Is it possible to change the language of Card Rummy?
+              Is it possible to change the language of 3 Patti Ludo?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1252,7 +1252,7 @@ export default function Home() {
 
           <details className="group bg-[#0a1029]/50 rounded-xl border border-gray-700 hover:border-[#FFA500]/50 transition-all duration-300 shadow-md hover:shadow-lg">
             <summary className="flex items-center justify-between p-4 cursor-pointer text-white font-medium hover:text-[#FFA500] transition-colors">
-              Is Card Rummy available on iPhone (iOS)?
+              Is 3 Patti Ludo available on iPhone (iOS)?
               <span className="transition group-open:rotate-180">
                 <svg fill="none" height="24" shapeRendering="geometricPrecision" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.5" viewBox="0 0 24 24" width="24">
                   <path d="M6 9l6 6 6-6"></path>
@@ -1273,7 +1273,7 @@ export default function Home() {
         <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Final Thoughts</h2>
           <div className="space-y-4">
           <p className="text-gray-300">
-            Card Rummy is one of the most popular online card games in the world. It not only provides you with fun or entertainment but also provides you with a great chance to earn money if you play games wisely. This app provides you with a simple and user-friendly interface that can make it easy, especially for beginners, to play games. The deposit or withdrawal system through JazzCash or EasyPaisa is very convenient, which makes this platform very easy to use. If you play responsibly, make plans with smart strategies, and focus on your skill rather than luck, Card Rummy can become a more exciting or rewarding gaming experience.
+            3 Patti Ludo is one of the most popular online card games in the world. It not only provides you with fun or entertainment but also provides you with a great chance to earn money if you play games wisely. This app provides you with a simple and user-friendly interface that can make it easy, especially for beginners, to play games. The deposit or withdrawal system through JazzCash or EasyPaisa is very convenient, which makes this platform very easy to use. If you play responsibly, make plans with smart strategies, and focus on your skill rather than luck, 3 Patti Ludo can become a more exciting or rewarding gaming experience.
           </p>
           </div>
         </div>

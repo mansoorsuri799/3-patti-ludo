@@ -1,11 +1,11 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://cardrummyapp.com.pk';
+  const baseUrl = 'https://3pattiludo.net.pk';
   
   // This API route ensures consistent robots.txt across all URL variations
   // (HTTP/HTTPS, www/non-www). Matches the static file exactly.
-  const robotsTxt = `# robots.txt for cardrummyapp.com.pk
+  const robotsTxt = `# robots.txt for 3pattiludo.net.pk
 
 # ============================================
 # AI CONTENT USAGE POLICY
@@ -38,15 +38,15 @@ Disallow: /api/
 Disallow: /admin/
 
 # Priority pages
-Allow: /download-card-rummy
-Allow: /deposit-money-in-card-rummy
-Allow: /withdraw-money-from-card-rummy
-Allow: /card-rummy-for-pc
+Allow: /download-3-patti-ludo
+Allow: /deposit-money-in-3-patti-ludo
+Allow: /withdraw-money-from-3-patti-ludo
+Allow: /3-patti-ludo-for-pc
 Allow: /about-us
 Allow: /blog
-Allow: /blog/is-card-rummy-real-or-fake
-Allow: /blog/create-card-rummy-account-and-login
-Allow: /blog/tips-to-win-big-in-card-rummy
+Allow: /blog/is-3-patti-ludo-real-or-fake
+Allow: /blog/create-3-patti-ludo-account-and-login
+Allow: /blog/tips-to-win-big-in-3-patti-ludo
 
 # Standard pages
 Allow: /contact-us

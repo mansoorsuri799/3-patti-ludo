@@ -7,10 +7,10 @@ import MobileNavigation from './MobileNavigation';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/download-card-rummy', label: 'Download' },
-  { href: '/deposit-money-in-card-rummy', label: 'Deposit' },
-  { href: '/withdraw-money-from-card-rummy', label: 'Withdraw' },
-  { href: '/card-rummy-for-pc', label: 'PC Version' },
+  { href: '/download-3-patti-ludo', label: 'Download' },
+  { href: '/deposit-money-in-3-patti-ludo', label: 'Deposit' },
+  { href: '/withdraw-money-from-3-patti-ludo', label: 'Withdraw' },
+  { href: '/3-patti-ludo-for-pc', label: 'PC Version' },
   { href: '/about-us', label: 'About Us' },
   { href: '/blog', label: 'Blog' },
   { href: '/contact-us', label: 'Contact Us' },
@@ -31,8 +31,8 @@ export default function Header() {
         <Link href="/" className="flex items-center">
           <div className="relative h-10 w-10 mr-2">
             <Image
-              src="/card-rummy.webp"
-              alt="Card Rummy Logo"
+              src="/3-patti-ludo.webp"
+              alt="3 Patti Ludo Logo"
               width={40}
               height={40}
               className="object-contain"
@@ -41,7 +41,7 @@ export default function Header() {
             />
           </div>
           <span className="text-accent text-xl md:text-2xl font-bold">
-            Card Rummy
+            3 Patti Ludo
           </span>
         </Link>
 

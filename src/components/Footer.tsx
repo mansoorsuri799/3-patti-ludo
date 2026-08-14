@@ -8,9 +8,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* About Column */}
           <div>
-            <h2 className="text-xl font-bold text-accent mb-4">Card Rummy</h2>
+            <h2 className="text-xl font-bold text-accent mb-4">3 Patti Ludo</h2>
             <p className="text-sm text-gray-300 mb-4">
-              Card Rummy is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, Dragon vs Tiger and many other exciting games. Earn real cash with JazzCash & EasyPaisa payments.
+              3 Patti Ludo is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, Dragon vs Tiger and many other exciting games. Earn real cash with JazzCash & EasyPaisa payments.
             </p>
             <div className="flex space-x-4">
               <a href="https://www.facebook.com/share/1at8tjJcje/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
@@ -31,12 +31,12 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/download-card-rummy" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/download-3-patti-ludo" className="text-gray-300 hover:text-accent transition-colors">
                   Download
                 </Link>
               </li>
               <li>
-                <Link href="/card-rummy-for-pc" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/3-patti-ludo-for-pc" className="text-gray-300 hover:text-accent transition-colors">
                   PC Version
                 </Link>
               </li>
@@ -63,22 +63,22 @@ export default function Footer() {
             <h2 className="text-lg font-semibold mb-4 text-accent">Resources</h2>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/deposit-money-in-card-rummy" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/deposit-money-in-3-patti-ludo" className="text-gray-300 hover:text-accent transition-colors">
                   Deposit Guide
                 </Link>
               </li>
               <li>
-                <Link href="/withdraw-money-from-card-rummy" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/withdraw-money-from-3-patti-ludo" className="text-gray-300 hover:text-accent transition-colors">
                   Withdraw Guide
                 </Link>
               </li>
               <li>
-                <Link href="/blog/create-card-rummy-account-and-login" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/create-3-patti-ludo-account-and-login" className="text-gray-300 hover:text-accent transition-colors">
                   Account & Login
                 </Link>
               </li>
               <li>
-                <Link href="/blog/tips-to-win-big-in-card-rummy" className="text-gray-300 hover:text-accent transition-colors">
+                <Link href="/blog/tips-to-win-big-in-3-patti-ludo" className="text-gray-300 hover:text-accent transition-colors">
                   Tips to Win Big
                 </Link>
               </li>
@@ -99,14 +99,14 @@ export default function Footer() {
           <div>
             <h2 className="text-lg font-semibold mb-4 text-accent">Download App</h2>
             <p className="text-sm text-gray-300 mb-4">
-              Download Card Rummy to enjoy the best card gaming experience and earn real cash rewards on your mobile device.
+              Download 3 Patti Ludo to enjoy the best card gaming experience and earn real cash rewards on your mobile device.
             </p>
-            <CtaButton ariaLabel="Download Card Rummy app for Android">DOWNLOAD NOW</CtaButton>
+            <CtaButton ariaLabel="Download 3 Patti Ludo app for Android">DOWNLOAD NOW</CtaButton>
           </div>
         </div>
         
         <div className="border-t border-gray-800 mt-8 pt-4 pb-3 text-center text-sm text-gray-400">
-          <p className="mb-0">© 2026 Card Rummy. All rights reserved. | <Link href="/" className="hover:text-accent">cardrummyapp.com.pk</Link></p>
+          <p className="mb-0">© 2026 3 Patti Ludo. All rights reserved. | <Link href="/" className="hover:text-accent">3pattiludo.net.pk</Link></p>
         </div>
       </div>
     </footer>

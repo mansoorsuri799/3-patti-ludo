@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 export const DOWNLOAD_URL =
-  'https://pkcardrummy.com/?from_gameid=6276686&channelCode=6191689';
+  'https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000';
 
 type IconKind = 'download' | 'arrow' | 'mail';
 

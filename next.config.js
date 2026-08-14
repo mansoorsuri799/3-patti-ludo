@@ -58,8 +58,32 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: '/card-rummy.webp',
+        destination: '/3-patti-ludo.webp',
+        permanent: true,
+      },
+      ...[
+        '/blog/3patti-blue-vs-3-patti-ludo',
+        '/blog/3patti-gold-vs-3-patti-ludo',
+        '/blog/3patti-lucky-vs-3-patti-ludo',
+        '/blog/3patti-room-vs-3-patti-ludo',
+        '/blog/how-to-use-3-patti-ludo-app-pakistan-guide-2026',
+        '/blog/dragon-vs-tiger-andar-bahar-high-payout-games',
+        '/blog/3-patti-ludo-tips-10-smart-tricks',
+        '/blog/3-patti-ludo-old-version-features-review-2026',
+        '/blog/3-patti-ludo-latest-version-new-features-2026-updates',
+        '/blog/ways-to-earn-money-with-3-patti-ludo-2026',
+        '/blog/3-patti-ludo-app-review-2026',
+        '/blog/ips-exceed-issue-3-patti-ludo-how-to-fix',
+        '/blog/responsible-gaming-guide-3-patti-ludo',
+      ].map((source) => ({
+        source,
+        destination: '/blog',
+        permanent: true,
+      })),
+      {
         source: '/card-rummy-logo.webp',
-        destination: '/card-rummy.webp',
+        destination: '/3-patti-ludo.webp',
         permanent: true,
       },
     ];
@@ -72,10 +96,10 @@ const nextConfig = {
         source: '/.well-known/:path*',
         destination: '/public/.well-known/:path*',
       },
-      // Redirect old 3Patti Blue logo to Card Rummy logo
+      // Redirect old 3Patti Blue logo to 3 Patti Ludo logo
       {
         source: '/3-patti-blue-logo.webp',
-        destination: '/card-rummy.webp',
+        destination: '/3-patti-ludo.webp',
       },
     ];
   },
