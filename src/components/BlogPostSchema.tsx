@@ -1,6 +1,6 @@
 import { imageObjectLicensing } from "@/lib/schemaImageLicensing";
 
-const BASE = "https://3pattiludo.net.pk";
+const BASE = "https://3pattiludogame.com.pk";
 
 function safeJsonLd(obj: object): string {
   return JSON.stringify(obj).replace(/</g, "\\u003c");

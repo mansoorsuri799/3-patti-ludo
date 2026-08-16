@@ -19,18 +19,18 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/about-us",
+    canonical: "https://3pattiludogame.com.pk/about-us",
   },
   openGraph: {
     title: 'About 3 Patti Ludo - Pakistan\'s Premier Card Gaming Platform',
     description: 'Learn about 3 Patti Ludo, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
-    url: "https://3pattiludo.net.pk/about-us",
+    url: "https://3pattiludogame.com.pk/about-us",
     siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://3pattiludo.net.pk/feature/og-image.webp",
+        url: "https://3pattiludogame.com.pk/feature/og-image.webp",
         width: 512,
         height: 512,
         alt: "About 3 Patti Ludo - Premier Card Gaming Platform",
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: 'About 3 Patti Ludo - Pakistan\'s Premier Card Gaming Platform',
     description: 'Learn about 3 Patti Ludo, our history, mission, and vision for creating the best card gaming platform in Pakistan with real cash rewards.',
-    images: ["https://3pattiludo.net.pk/feature/twitter-card.webp"],
+    images: ["https://3pattiludogame.com.pk/feature/twitter-card.webp"],
   },
 };
 
@@ -77,7 +77,7 @@ export default function AboutPage() {
               <div className="md:w-2/3 md:pl-4 lg:pl-6">
                 <div className="prose prose-lg max-w-none">
                   <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                    Welcome to <a href="https://www.3pattiludo.net.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.3pattiludo.net.pk</a>, a trusted platform to provide the latest information about <Link href="/" className="text-accent hover:underline font-semibold">3 Patti Ludo</Link>. This is one of the most popular online casino games in Pakistan, having <span className="font-bold text-accent">500K+ users</span>. <a href="https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download 3 Patti Ludo</a> now to join thousands of players earning real cash rewards.
+                    Welcome to <a href="https://www.3pattiludogame.com.pk/" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.3pattiludogame.com.pk</a>, a trusted platform to provide the latest information about <Link href="/" className="text-accent hover:underline font-semibold">3 Patti Ludo</Link>. This is one of the most popular online casino games in Pakistan, having <span className="font-bold text-accent">500K+ users</span>. <a href="https://pk3pattiludo.com/?from_gameid=7954502&channelCode=200000" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline font-semibold">Download 3 Patti Ludo</a> now to join thousands of players earning real cash rewards.
                   </p>
                   <p className="text-lg text-gray-300 leading-relaxed">
                     Hundreds of people are playing these wonderful games and earning a handsome amount on a daily or weekly basis.
@@ -117,8 +117,8 @@ export default function AboutPage() {
               "@type": "Organization",
               "name": "3 Patti Ludo",
               "alternateName": "3 Patti Ludo",
-              "url": "https://3pattiludo.net.pk",
-              "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+              "url": "https://3pattiludogame.com.pk",
+              "logo": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
               "description": "3 Patti Ludo is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, Dragon vs Tiger and more with real cash rewards.",
               "foundingDate": "2024",
               "foundingLocation": {
@@ -141,7 +141,7 @@ export default function AboutPage() {
             },
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://3pattiludo.net.pk/about-us"
+              "@id": "https://3pattiludogame.com.pk/about-us"
             }
           })
         }}
@@ -153,8 +153,8 @@ export default function AboutPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
-              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://3pattiludo.net.pk/about-us" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludogame.com.pk" },
+              { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://3pattiludogame.com.pk/about-us" }
             ]
           })
         }}

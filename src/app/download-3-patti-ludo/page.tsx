@@ -26,18 +26,18 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/download-3-patti-ludo",
+    canonical: "https://3pattiludogame.com.pk/download-3-patti-ludo",
   },
   openGraph: {
     title: 'Download 3 Patti Ludo Game Free APK For Android',
     description: 'Download 3 Patti Ludo APK free. Play Teen Patti, Rummy & more. Earn real cash with secure payments. 500K+ downloads!',
-    url: "https://3pattiludo.net.pk/download-3-patti-ludo",
+    url: "https://3pattiludogame.com.pk/download-3-patti-ludo",
     siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://3pattiludo.net.pk/feature/og-image.webp",
+        url: "https://3pattiludogame.com.pk/feature/og-image.webp",
         width: 512,
         height: 512,
         alt: "Download 3 Patti Ludo APK",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: 'Download 3 Patti Ludo Game Free APK For Android',
     description: 'Download 3 Patti Ludo APK free. Play Teen Patti, Rummy & more. Earn real cash with secure payments. 500K+ downloads!',
-    images: ["https://3pattiludo.net.pk/feature/twitter-card.webp"],
+    images: ["https://3pattiludogame.com.pk/feature/twitter-card.webp"],
   },
 };
 
@@ -78,15 +78,15 @@ export default function DownloadPage() {
     "datePublished": "2026-01-03",
     "description": "Download 3 Patti Ludo APK free for Android. Play Teen Patti, Rummy, Dragon Tiger & more. Earn real cash with JazzCash & EasyPaisa.",
     "screenshot": [
-      "https://3pattiludo.net.pk/3-patti-ludo-game.webp",
-      "https://3pattiludo.net.pk/3-patti-ludo-pakistan.webp",
-      "https://3pattiludo.net.pk/3-patti-ludo-deposit-money.webp"
+      "https://3pattiludogame.com.pk/3-patti-ludo-game.webp",
+      "https://3pattiludogame.com.pk/3-patti-ludo-pakistan.webp",
+      "https://3pattiludogame.com.pk/3-patti-ludo-deposit-money.webp"
     ],
-    "image": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+    "image": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
     "author": {
       "@type": "Organization",
       "name": "3 Patti Ludo",
-      "url": "https://3pattiludo.net.pk"
+      "url": "https://3pattiludogame.com.pk"
     },
     "inLanguage": ["en", "ur"],
     "countriesSupported": "PK"
@@ -106,8 +106,8 @@ export default function DownloadPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
-              { "@type": "ListItem", "position": 2, "name": "Download 3 Patti Ludo", "item": "https://3pattiludo.net.pk/download-3-patti-ludo" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludogame.com.pk" },
+              { "@type": "ListItem", "position": 2, "name": "Download 3 Patti Ludo", "item": "https://3pattiludogame.com.pk/download-3-patti-ludo" }
             ]
           })
         }}

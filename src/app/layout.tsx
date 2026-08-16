@@ -28,7 +28,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://3pattiludo.net.pk'),
+  metadataBase: new URL('https://3pattiludogame.com.pk'),
   title: {
     default: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
     template: "%s | 3 Patti Ludo"
@@ -94,24 +94,24 @@ export const metadata: Metadata = {
     google: "8a7c21f6e90a89ef",
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk",
+    canonical: "https://3pattiludogame.com.pk",
   },
   openGraph: {
     title: "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
     description: "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!",
-    url: "https://3pattiludo.net.pk",
+    url: "https://3pattiludogame.com.pk",
     siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://3pattiludo.net.pk/feature/og-image.webp",
+        url: "https://3pattiludogame.com.pk/feature/og-image.webp",
         width: 512,
         height: 512,
         alt: "3 Patti Ludo - Premier Card Gaming Platform",
       },
       {
-        url: "https://3pattiludo.net.pk/feature/og-image-square.webp",
+        url: "https://3pattiludogame.com.pk/feature/og-image-square.webp",
         width: 512,
         height: 512,
         alt: "3 Patti Ludo - Premier Card Gaming Platform",
@@ -125,7 +125,7 @@ export const metadata: Metadata = {
     creator: "@3pattiludo",
     images: [
       {
-        url: "https://3pattiludo.net.pk/feature/twitter-card.webp",
+        url: "https://3pattiludogame.com.pk/feature/twitter-card.webp",
         width: 512,
         height: 512,
         alt: "3 Patti Ludo - Premier Card Gaming Platform",
@@ -214,8 +214,8 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Organization",
               "name": "3 Patti Ludo",
-              "url": "https://3pattiludo.net.pk",
-              "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+              "url": "https://3pattiludogame.com.pk",
+              "logo": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
               "description": "3 Patti Ludo is Pakistan's premier card gaming platform, offering Teen Patti, Rummy, and many other card games with real cash rewards.",
               "sameAs": [
                 "https://facebook.com/3pattiludo",

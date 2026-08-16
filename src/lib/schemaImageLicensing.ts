@@ -1,5 +1,5 @@
 /** Site origin for absolute schema URLs */
-export const SITE_ORIGIN = "https://3pattiludo.net.pk";
+export const SITE_ORIGIN = "https://3pattiludogame.com.pk";
 
 /** Schema.org Organization node reused as creator across ImageObjects */
 export const IMAGE_CREATOR = {

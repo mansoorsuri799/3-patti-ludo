@@ -28,12 +28,12 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/blog/is-3-patti-ludo-real-or-fake",
+    canonical: "https://3pattiludogame.com.pk/blog/is-3-patti-ludo-real-or-fake",
   },
   openGraph: {
     title: 'Is 3 Patti Ludo Real or Fake to Earn Money?',
     description: 'Complete guide about 3 Patti Ludo legitimacy, payment methods, and safety tips for Pakistani players.',
-    url: "https://3pattiludo.net.pk/blog/is-3-patti-ludo-real-or-fake",
+    url: "https://3pattiludogame.com.pk/blog/is-3-patti-ludo-real-or-fake",
     siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "article",
@@ -47,18 +47,18 @@ export default function ThreePattiLudoRealOrFakePage() {
     "@type": "BlogPosting",
     "headline": "Is 3 Patti Ludo Real or Fake to Earn Money? - Complete Guide 2026",
     "description": "Discover if 3 Patti Ludo app is real or fake. Learn about legitimacy, payment methods, safety tips, and how to identify fake apps.",
-    "image": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+    "image": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
     "author": {
       "@type": "Organization",
       "name": "3 Patti Ludo",
-      "url": "https://3pattiludo.net.pk"
+      "url": "https://3pattiludogame.com.pk"
     },
     "publisher": {
       "@type": "Organization",
       "name": "3 Patti Ludo",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
         ...imageObjectLicensing,
         "creditText": "3 Patti Ludo logo"
       }
@@ -67,7 +67,7 @@ export default function ThreePattiLudoRealOrFakePage() {
     "dateModified": "2026-01-03",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://3pattiludo.net.pk/blog/is-3-patti-ludo-real-or-fake"
+      "@id": "https://3pattiludogame.com.pk/blog/is-3-patti-ludo-real-or-fake"
     },
     "articleSection": "Gaming",
     "keywords": "3 Patti Ludo real or fake, 3 Patti Ludo legit, 3 Patti Ludo Pakistan, 3 Patti Ludo safety",
@@ -355,7 +355,7 @@ export default function ThreePattiLudoRealOrFakePage() {
                   </span>
                 </summary>
                 <div className="p-4 pt-0 text-gray-300">
-                  Make sure you have downloaded the 3 Patti Ludo app from the official site (3pattiludo.net.pk) to earn real money and use strong passwords to protect your account from hackers. Never share your login credentials with anyone.
+                  Make sure you have downloaded the 3 Patti Ludo app from the official site (3pattiludogame.com.pk) to earn real money and use strong passwords to protect your account from hackers. Never share your login credentials with anyone.
                 </div>
               </details>
 

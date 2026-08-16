@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/blog",
+    canonical: "https://3pattiludogame.com.pk/blog",
   },
 };
 

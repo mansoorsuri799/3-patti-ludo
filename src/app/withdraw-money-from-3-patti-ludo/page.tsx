@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'How to Withdraw Money from 3 Patti Ludo? | Fast & Secure Withdrawal Guide',
     description: 'Step-by-step guide to withdraw money from 3 Patti Ludo using JazzCash, EasyPaisa, and Bank Transfer. Quick and secure withdrawals.',
-    url: 'https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo',
+    url: 'https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo',
     siteName: '3 Patti Ludo',
     type: 'article',
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: 'Learn how to withdraw money from 3 Patti Ludo using our complete withdrawal guide.',
   },
   alternates: {
-    canonical: 'https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo',
+    canonical: 'https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo',
   },
 };
 
@@ -317,38 +317,38 @@ export default function WithdrawMoneyPage() {
             "@graph": [
               {
                 "@type": "Article",
-                "@id": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo#article",
+                "@id": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo#article",
                 "headline": "How to Withdraw Money from 3 Patti Ludo?",
                 "description": "Step-by-step guide to withdraw money from 3 Patti Ludo using JazzCash, EasyPaisa, and Bank Card. Learn the complete withdrawal process for secure cash out.",
-                "url": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo",
+                "url": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo",
                 "articleBody": "3 Patti Ludo is a well-known online card game that offers many variants of Teen Patti and allows players to earn real money. You can withdraw funds to JazzCash, EasyPaisa, or Bank Card. For Bank Card, choose your bank, enter account number, user name, and email. Maximum withdrawal via Bank Card is PKR 20,000. The process takes 9 steps: open app, click wallet, choose withdraw, type amount, select payment method, enter details, confirm, wait for processing, then check your account.",
-                "author": { "@type": "Organization", "name": "3 Patti Ludo", "url": "https://3pattiludo.net.pk" },
+                "author": { "@type": "Organization", "name": "3 Patti Ludo", "url": "https://3pattiludogame.com.pk" },
                 "publisher": {
                   "@type": "Organization",
                   "name": "3 Patti Ludo",
                   "logo": {
                   "@type": "ImageObject",
-                  "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+                  "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
                   ...imageObjectLicensing,
                   "creditText": "3 Patti Ludo logo"
                 }
                 },
                 "datePublished": "2026-01-01",
                 "dateModified": "2026-03-13",
-                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo" },
+                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo" },
                 "inLanguage": "en-US",
                 "hasPart": {
                   "@type": "HowTo",
-                  "@id": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo#howto",
+                  "@id": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo#howto",
                   "name": "Withdraw Money from 3 Patti Ludo"
                 }
               },
               {
                 "@type": "HowTo",
-                "@id": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo#howto",
+                "@id": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo#howto",
                 "name": "How to Withdraw Money from 3 Patti Ludo",
                 "description": "Step-by-step guide to withdraw money from 3 Patti Ludo using JazzCash, EasyPaisa, and Bank Card.",
-                "url": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo",
+                "url": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo",
                 "totalTime": "PT5M",
                 "estimatedCost": { "@type": "MonetaryAmount", "currency": "PKR", "value": "0" },
                 "step": [
@@ -365,7 +365,7 @@ export default function WithdrawMoneyPage() {
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo#faq",
+                "@id": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo#faq",
                 "mainEntity": [
                   { "@type": "Question", "name": "What is the minimum amount that we can withdraw from the 3 Patti Ludo Game?", "acceptedAnswer": { "@type": "Answer", "text": "You can easily withdraw a minimum of Rs 100 from your 3 Patti Ludo account, as it supports withdrawals of that amount." } },
                   { "@type": "Question", "name": "How long does 3 Patti Ludo take to send withdrawals?", "acceptedAnswer": { "@type": "Answer", "text": "3 Patti Ludo usually processes withdrawals in 3 to 24 hours. It may take longer due to some issues." } },
@@ -385,8 +385,8 @@ export default function WithdrawMoneyPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
-              { "@type": "ListItem", "position": 2, "name": "Withdraw Money from 3 Patti Ludo", "item": "https://3pattiludo.net.pk/withdraw-money-from-3-patti-ludo" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludogame.com.pk" },
+              { "@type": "ListItem", "position": 2, "name": "Withdraw Money from 3 Patti Ludo", "item": "https://3pattiludogame.com.pk/withdraw-money-from-3-patti-ludo" }
             ]
           })
         }}

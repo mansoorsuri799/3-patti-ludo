@@ -47,19 +47,19 @@ export const metadata: Metadata = {
     description: '3 Patti Ludo 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
     images: [
       {
-        url: 'https://3pattiludo.net.pk/3-patti-ludo.webp',
+        url: 'https://3pattiludogame.com.pk/3-patti-ludo.webp',
         width: 512,
         height: 512,
         alt: '3 Patti Ludo - Pakistan\'s #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger.'
       },
       {
-        url: 'https://3pattiludo.net.pk/feature/og-image.webp',
+        url: 'https://3pattiludogame.com.pk/feature/og-image.webp',
         width: 512,
         height: 512,
         alt: '3 Patti Ludo - Premier Card Gaming Platform'
       },
       {
-        url: 'https://3pattiludo.net.pk/feature/og-image-square.webp',
+        url: 'https://3pattiludogame.com.pk/feature/og-image-square.webp',
         width: 512,
         height: 512,
         alt: '3 Patti Ludo - Premier Card Gaming Platform'
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '3 Patti Ludo Pakistan v1.230(1) Free Download Official APK',
     description: '3 Patti Ludo 2026 - Pakistan\'s #1 card game platform. Join 500K+ players. Play Teen Patti, Rummy & more. Earn real money with JazzCash & EasyPaisa. Download now!',
-    images: ['https://3pattiludo.net.pk/3-patti-ludo.webp', 'https://3pattiludo.net.pk/feature/og-image.webp']
+    images: ['https://3pattiludogame.com.pk/3-patti-ludo.webp', 'https://3pattiludogame.com.pk/feature/og-image.webp']
   }
 };
 
@@ -82,19 +82,19 @@ export default function Home() {
     "@graph": [
       {
         "@type": "WebSite",
-        "@id": "https://3pattiludo.net.pk/#website",
-        "url": "https://3pattiludo.net.pk/",
+        "@id": "https://3pattiludogame.com.pk/#website",
+        "url": "https://3pattiludogame.com.pk/",
         "name": "3 Patti Ludo",
         "description": "Pakistan's premier card game platform with Teen Patti, Rummy, Dragon Tiger and more",
         "inLanguage": "en-US"
       },
       {
         "@type": "WebPage",
-        "@id": "https://3pattiludo.net.pk/#webpage",
-        "url": "https://3pattiludo.net.pk/",
+        "@id": "https://3pattiludogame.com.pk/#webpage",
+        "url": "https://3pattiludogame.com.pk/",
         "name": "3 Patti Ludo Pakistan v1.230(1) Free Download Official APK",
         "description": "3 Patti Ludo 2026 - Pakistan's #1 card game platform. Download 3 Patti Ludo APK, play Teen Patti, Rummy, Dragon vs Tiger & win real cash.",
-        "isPartOf": { "@id": "https://3pattiludo.net.pk/#website" },
+        "isPartOf": { "@id": "https://3pattiludogame.com.pk/#website" },
         "speakable": {
           "@type": "SpeakableSpecification",
           "cssSelector": [
@@ -113,7 +113,7 @@ export default function Home() {
         },
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+          "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
           "width": 512,
           "height": 512,
           "name": "3 Patti Ludo",
@@ -123,9 +123,9 @@ export default function Home() {
       },
       {
         "@type": "ImageObject",
-        "@id": "https://3pattiludo.net.pk/3-patti-ludo.webp#primary",
-        "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
-        "contentUrl": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "@id": "https://3pattiludogame.com.pk/3-patti-ludo.webp#primary",
+        "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
+        "contentUrl": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
         "name": "3 Patti Ludo",
         "description": "3 Patti Ludo - Pakistan's premier card game app. Official 3 Patti Ludo brand image with playing cards. Play Teen Patti, Rummy, Dragon vs Tiger and win real cash. Download 3 Patti Ludo APK.",
         "width": 512,
@@ -134,12 +134,12 @@ export default function Home() {
       },
       {
         "@type": "Organization",
-        "@id": "https://3pattiludo.net.pk/#organization",
+        "@id": "https://3pattiludogame.com.pk/#organization",
         "name": "3 Patti Ludo",
-        "url": "https://3pattiludo.net.pk/",
+        "url": "https://3pattiludogame.com.pk/",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+          "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
           "width": 512,
           "height": 512,
           ...imageObjectLicensing,
@@ -150,7 +150,7 @@ export default function Home() {
         ],
         "contactPoint": {
           "@type": "ContactPoint",
-          "email": "support@3pattiludo.net.pk",
+          "email": "support@3pattiludogame.com.pk",
           "contactType": "Customer Support",
           "areaServed": "PK"
         }
@@ -160,8 +160,8 @@ export default function Home() {
         "name": "3 Patti Ludo",
         "operatingSystem": "Android 5.0+",
         "applicationCategory": "GameApplication",
-        "image": "https://3pattiludo.net.pk/3-patti-ludo.webp",
-        "logo": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "image": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
+        "logo": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.5",
@@ -177,10 +177,10 @@ export default function Home() {
         "fileSize": "49MB",
         "description": "3 Patti Ludo is Pakistan's most popular online card gaming app where players earn real money by playing Teen Patti, Rummy, Dragon vs Tiger, Andar Bahar, and more. It supports fast deposits and withdrawals via JazzCash and EasyPaisa, offers daily bonuses and VIP rewards, and has over 500,000 active players across Pakistan.",
         "screenshot": [
-          "https://3pattiludo.net.pk/3-patti-ludo.webp",
-          "https://3pattiludo.net.pk/3-patti-ludo-game.webp",
-          "https://3pattiludo.net.pk/3-patti-ludo-pakistan.webp",
-          "https://3pattiludo.net.pk/3-patti-ludo-user-bonus-register.webp"
+          "https://3pattiludogame.com.pk/3-patti-ludo.webp",
+          "https://3pattiludogame.com.pk/3-patti-ludo-game.webp",
+          "https://3pattiludogame.com.pk/3-patti-ludo-pakistan.webp",
+          "https://3pattiludogame.com.pk/3-patti-ludo-user-bonus-register.webp"
         ],
         "author": {
           "@type": "Organization",
@@ -203,7 +203,7 @@ export default function Home() {
             "name": "How to download 3 Patti Ludo?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can download 3 Patti Ludo APK from the official website 3pattiludo.net.pk. The app is available for Android devices and can be installed directly by downloading the APK file."
+              "text": "You can download 3 Patti Ludo APK from the official website 3pattiludogame.com.pk. The app is available for Android devices and can be installed directly by downloading the APK file."
             }
           },
           {
@@ -211,7 +211,7 @@ export default function Home() {
             "name": "How to download 3 Patti Ludo app for Android?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "To download the 3 Patti Ludo app for Android, visit 3pattiludo.net.pk, click the download button, enable Unknown Sources in your settings, and install the APK file. The 3 Patti Ludo game is free to download and works on Android 5.0 or higher."
+              "text": "To download the 3 Patti Ludo app for Android, visit 3pattiludogame.com.pk, click the download button, enable Unknown Sources in your settings, and install the APK file. The 3 Patti Ludo game is free to download and works on Android 5.0 or higher."
             }
           },
           {
@@ -267,7 +267,7 @@ export default function Home() {
             "name": "How do I contact 3 Patti Ludo customer support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can contact 3 Patti Ludo customer support via 24/7 live chat within the app, email at support@3pattiludo.net.pk, or through WhatsApp. Support team responds quickly to all queries."
+              "text": "You can contact 3 Patti Ludo customer support via 24/7 live chat within the app, email at support@3pattiludogame.com.pk, or through WhatsApp. Support team responds quickly to all queries."
             }
           },
           {
@@ -355,7 +355,7 @@ export default function Home() {
           >
             <meta itemProp="name" content="3 Patti Ludo" />
             <meta itemProp="description" content="3 Patti Ludo - Pakistan's #1 card game app. Play Teen Patti, Rummy, Dragon vs Tiger. Download 3 Patti Ludo APK for Android." />
-            <meta itemProp="url" content="https://3pattiludo.net.pk/3-patti-ludo.webp" />
+            <meta itemProp="url" content="https://3pattiludogame.com.pk/3-patti-ludo.webp" />
             <Image
               src="/3-patti-ludo.webp"
               alt="3 Patti Ludo – Pakistan's #1 Card Game App"
@@ -1148,7 +1148,7 @@ export default function Home() {
               </span>
             </summary>
             <div className="p-4 pt-0 text-gray-300 border-t border-gray-700/50">
-              To download 3 Patti Ludo APK, visit 3pattiludo.net.pk and click the download button. The 3 Patti Ludo APK file will be saved to your device. Enable "Install from Unknown Sources" in your Android settings, then open the downloaded file to install 3 Patti Ludo.
+              To download 3 Patti Ludo APK, visit 3pattiludogame.com.pk and click the download button. The 3 Patti Ludo APK file will be saved to your device. Enable "Install from Unknown Sources" in your Android settings, then open the downloaded file to install 3 Patti Ludo.
             </div>
           </details>
 

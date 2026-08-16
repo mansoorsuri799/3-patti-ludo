@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://3pattiludo.net.pk';
+  const baseUrl = 'https://3pattiludogame.com.pk';
   
   // Define page type
   type PageType = {

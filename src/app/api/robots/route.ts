@@ -1,11 +1,11 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const baseUrl = 'https://3pattiludo.net.pk';
+  const baseUrl = 'https://3pattiludogame.com.pk';
   
   // This API route ensures consistent robots.txt across all URL variations
   // (HTTP/HTTPS, www/non-www). Matches the static file exactly.
-  const robotsTxt = `# robots.txt for 3pattiludo.net.pk
+  const robotsTxt = `# robots.txt for 3pattiludogame.com.pk
 
 # ============================================
 # AI CONTENT USAGE POLICY

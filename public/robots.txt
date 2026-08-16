@@ -1,4 +1,4 @@
-# robots.txt for 3pattiludo.net.pk
+# robots.txt for 3pattiludogame.com.pk
 
 # ============================================
 # AI CONTENT USAGE POLICY
@@ -122,9 +122,9 @@ Allow: /
 # SITEMAPS
 # ============================================
 
-Sitemap: https://3pattiludo.net.pk/sitemap-index.xml
-Sitemap: https://3pattiludo.net.pk/sitemap.xml
-Sitemap: https://3pattiludo.net.pk/image-sitemap.xml
+Sitemap: https://3pattiludogame.com.pk/sitemap-index.xml
+Sitemap: https://3pattiludogame.com.pk/sitemap.xml
+Sitemap: https://3pattiludogame.com.pk/image-sitemap.xml
 
 # ============================================
 # IMPORTANT: DO NOT ADD Host DIRECTIVE

@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/blog/tips-to-win-big-in-3-patti-ludo",
+    canonical: "https://3pattiludogame.com.pk/blog/tips-to-win-big-in-3-patti-ludo",
   },
   openGraph: {
     title: 'Tips to Win Big in 3 Patti Ludo - Expert Strategies',
@@ -299,20 +299,20 @@ export default function TipsToWinBig() {
             "author": {
               "@type": "Organization",
               "name": "3 Patti Ludo Team",
-              "url": "https://3pattiludo.net.pk"
+              "url": "https://3pattiludogame.com.pk"
             },
             "publisher": {
               "@type": "Organization",
               "name": "3 Patti Ludo",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+                "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
                 ...imageObjectLicensing
               }
             },
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://3pattiludo.net.pk/blog/tips-to-win-big-in-3-patti-ludo"
+              "@id": "https://3pattiludogame.com.pk/blog/tips-to-win-big-in-3-patti-ludo"
             }
           })
         }}

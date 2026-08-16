@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/blog/create-3-patti-ludo-account-and-login",
+    canonical: "https://3pattiludogame.com.pk/blog/create-3-patti-ludo-account-and-login",
   },
   openGraph: {
     title: 'How to Create Account and Login? - 3 Patti Ludo',
@@ -252,20 +252,20 @@ export default function CreateAccountLogin() {
             "author": {
               "@type": "Organization",
               "name": "3 Patti Ludo Team",
-              "url": "https://3pattiludo.net.pk"
+              "url": "https://3pattiludogame.com.pk"
             },
             "publisher": {
               "@type": "Organization",
               "name": "3 Patti Ludo",
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+                "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
                 ...imageObjectLicensing
               }
             },
             "mainEntityOfPage": {
               "@type": "WebPage",
-              "@id": "https://3pattiludo.net.pk/blog/create-3-patti-ludo-account-and-login"
+              "@id": "https://3pattiludogame.com.pk/blog/create-3-patti-ludo-account-and-login"
             }
           })
         }}

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Contact Us - 3 Patti Ludo',
     description: 'Get in touch with 3 Patti Ludo support team for any queries or assistance.',
-    url: 'https://3pattiludo.net.pk/contact-us',
+    url: 'https://3pattiludogame.com.pk/contact-us',
     siteName: '3 Patti Ludo',
     type: 'website',
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Get in touch with 3 Patti Ludo support team for any queries or assistance.',
   },
   alternates: {
-    canonical: 'https://3pattiludo.net.pk/contact-us',
+    canonical: 'https://3pattiludogame.com.pk/contact-us',
   },
   robots: {
     index: true,
@@ -56,12 +56,12 @@ export default function Contact() {
                 <p className="text-center mb-4 text-gray-400">Send us your questions or concerns via email</p>
                 <div className="flex justify-center w-full min-w-0 overflow-hidden px-4">
                   <CtaButton
-                    href="mailto:support@3pattiludo.net.pk"
+                    href="mailto:support@3pattiludogame.com.pk"
                     icon="mail"
                     ariaLabel="Send email to 3 Patti Ludo support"
                     className="max-w-full text-sm sm:text-base md:text-lg px-4 md:px-8"
                   >
-                    support@3pattiludo.net.pk
+                    support@3pattiludogame.com.pk
                   </CtaButton>
                 </div>
               </div>
@@ -122,10 +122,10 @@ export default function Contact() {
             "mainEntity": {
               "@type": "Organization",
               "name": "3 Patti Ludo",
-              "url": "https://3pattiludo.net.pk",
+              "url": "https://3pattiludogame.com.pk",
               "contactPoint": {
                 "@type": "ContactPoint",
-                "email": "support@3pattiludo.net.pk",
+                "email": "support@3pattiludogame.com.pk",
                 "contactType": "Customer Support",
                 "availableLanguage": ["English", "Urdu"]
               }

@@ -27,12 +27,12 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://3pattiludo.net.pk/3-patti-ludo-for-pc",
+    canonical: "https://3pattiludogame.com.pk/3-patti-ludo-for-pc",
   },
   openGraph: {
     title: '3 Patti Ludo for PC Download Latest Version Free 2026',
     description: 'Download 3 Patti Ludo for PC using Android Emulator. Play on bigger screen with better performance.',
-    url: "https://3pattiludo.net.pk/3-patti-ludo-for-pc",
+    url: "https://3pattiludogame.com.pk/3-patti-ludo-for-pc",
     siteName: "3 Patti Ludo",
     locale: "en_US",
     type: "website",
@@ -46,18 +46,18 @@ export default function ThreePattiLudoForPCPage() {
     "@type": "TechArticle",
     "headline": "3 Patti Ludo for PC Download Latest Version Free 2026",
     "description": "Complete guide to download and play 3 Patti Ludo on PC using Android emulator. Learn about system requirements, best emulators, and features.",
-    "image": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+    "image": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
     "author": {
       "@type": "Organization",
       "name": "3 Patti Ludo",
-      "url": "https://3pattiludo.net.pk"
+      "url": "https://3pattiludogame.com.pk"
     },
     "publisher": {
       "@type": "Organization",
       "name": "3 Patti Ludo",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+        "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
         ...imageObjectLicensing,
         "creditText": "3 Patti Ludo logo"
       }
@@ -66,7 +66,7 @@ export default function ThreePattiLudoForPCPage() {
     "dateModified": "2026-01-03",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://3pattiludo.net.pk/3-patti-ludo-for-pc"
+      "@id": "https://3pattiludogame.com.pk/3-patti-ludo-for-pc"
     },
     "about": {
       "@type": "SoftwareApplication",
@@ -93,8 +93,8 @@ export default function ThreePattiLudoForPCPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
-              { "@type": "ListItem", "position": 2, "name": "3 Patti Ludo for PC", "item": "https://3pattiludo.net.pk/3-patti-ludo-for-pc" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludogame.com.pk" },
+              { "@type": "ListItem", "position": 2, "name": "3 Patti Ludo for PC", "item": "https://3pattiludogame.com.pk/3-patti-ludo-for-pc" }
             ]
           })
         }}
@@ -227,7 +227,7 @@ export default function ThreePattiLudoForPCPage() {
           <div className="space-y-4">
             <div className="bg-[#0A1029] rounded-lg p-6 border-l-4 border-[#FFA500]">
               <h3 className="text-lg font-bold text-white mb-2">Step 1:</h3>
-              <p className="text-gray-300">First, find the official website of 3 Patti Ludo, like <Link href="/" className="text-[#0ea5e9] hover:underline">www.3pattiludo.net.pk</Link>.</p>
+              <p className="text-gray-300">First, find the official website of 3 Patti Ludo, like <Link href="/" className="text-[#0ea5e9] hover:underline">www.3pattiludogame.com.pk</Link>.</p>
             </div>
 
             <div className="bg-[#0A1029] rounded-lg p-6 border-l-4 border-[#4ade80]">

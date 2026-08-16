@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'How to Deposit Money in 3 Patti Ludo? | Quick & Safe Payment Guide',
     description: 'Step-by-step guide to deposit money in 3 Patti Ludo using JazzCash and EasyPaisa. Quick, safe, and secure payment methods.',
-    url: 'https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo',
+    url: 'https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo',
     siteName: '3 Patti Ludo',
     type: 'article',
   },
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     description: 'Learn how to deposit money in 3 Patti Ludo using JazzCash and EasyPaisa with our complete guide.',
   },
   alternates: {
-    canonical: 'https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo',
+    canonical: 'https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo',
   },
 };
 
@@ -279,38 +279,38 @@ export default function DepositMoneyPage() {
             "@graph": [
               {
                 "@type": "Article",
-                "@id": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo#article",
+                "@id": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo#article",
                 "headline": "How to Deposit Money in 3 Patti Ludo?",
                 "description": "Step-by-step guide to deposit money in 3 Patti Ludo using JazzCash and EasyPaisa. Quick, safe, and secure payment methods.",
-                "url": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo",
+                "url": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo",
                 "articleBody": "3 Patti Ludo is an exciting online game where users can play many amazing games daily. Adding funds to the 3 Patti Ludo game is easy with JazzCash and EasyPaisa. The process: open app, click shop, select payment method (JazzCash or EasyPaisa), choose amount (Rs 200 to Rs 2000), click Add Chips, enter account number, approve payment request, then wait for funds to appear in your account.",
-                "author": { "@type": "Organization", "name": "3 Patti Ludo", "url": "https://3pattiludo.net.pk" },
+                "author": { "@type": "Organization", "name": "3 Patti Ludo", "url": "https://3pattiludogame.com.pk" },
                 "publisher": {
                   "@type": "Organization",
                   "name": "3 Patti Ludo",
                   "logo": {
                   "@type": "ImageObject",
-                  "url": "https://3pattiludo.net.pk/3-patti-ludo.webp",
+                  "url": "https://3pattiludogame.com.pk/3-patti-ludo.webp",
                   ...imageObjectLicensing,
                   "creditText": "3 Patti Ludo logo"
                 }
                 },
                 "datePublished": "2026-01-01",
                 "dateModified": "2026-03-13",
-                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo" },
+                "mainEntityOfPage": { "@type": "WebPage", "@id": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo" },
                 "inLanguage": "en-US",
                 "hasPart": {
                   "@type": "HowTo",
-                  "@id": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo#howto",
+                  "@id": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo#howto",
                   "name": "Deposit Money in 3 Patti Ludo"
                 }
               },
               {
                 "@type": "HowTo",
-                "@id": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo#howto",
+                "@id": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo#howto",
                 "name": "How to Deposit Money in 3 Patti Ludo",
                 "description": "Step-by-step guide to deposit money in 3 Patti Ludo using JazzCash and EasyPaisa",
-                "url": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo",
+                "url": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo",
                 "totalTime": "PT3M",
                 "estimatedCost": { "@type": "MonetaryAmount", "currency": "PKR", "value": "200" },
                 "step": [
@@ -325,7 +325,7 @@ export default function DepositMoneyPage() {
               },
               {
                 "@type": "FAQPage",
-                "@id": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo#faq",
+                "@id": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo#faq",
                 "mainEntity": [
                   { "@type": "Question", "name": "How can we add money to our 3 Patti Ludo account?", "acceptedAnswer": { "@type": "Answer", "text": "You can add money to your 3 Patti Ludo account by opening the app, selecting the shop option, choosing a payment method and amount, confirming the deposit, and approving the payment request." } },
                   { "@type": "Question", "name": "Is adding funds to 3 Patti Ludo secure?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it is safe to add funds to 3 Patti Ludo, as it uses a modern security system to protect your personal data and funds." } },
@@ -343,8 +343,8 @@ export default function DepositMoneyPage() {
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludo.net.pk" },
-              { "@type": "ListItem", "position": 2, "name": "Deposit Money in 3 Patti Ludo", "item": "https://3pattiludo.net.pk/deposit-money-in-3-patti-ludo" }
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://3pattiludogame.com.pk" },
+              { "@type": "ListItem", "position": 2, "name": "Deposit Money in 3 Patti Ludo", "item": "https://3pattiludogame.com.pk/deposit-money-in-3-patti-ludo" }
             ]
           })
         }}

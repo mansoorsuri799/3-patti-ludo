@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: 'Everything you need to know about 3 Patti Ludo safety and legal status in Pakistan. Risks, security, and safe play tips.',
     type: 'article',
   },
-  alternates: { canonical: "https://3pattiludo.net.pk/blog/is-3-patti-ludo-safe-legal-pakistan" },
+  alternates: { canonical: "https://3pattiludogame.com.pk/blog/is-3-patti-ludo-safe-legal-pakistan" },
 };
 
 export default function BlogIs3PattiLudoSafeLegal() {
@@ -161,7 +161,7 @@ export default function BlogIs3PattiLudoSafeLegal() {
               <strong>Account hacking:</strong> Use strong passwords and don't share OTP codes
             </li>
             <li>
-              <strong>Phishing:</strong> Only download from official website (3pattiludo.net.pk)
+              <strong>Phishing:</strong> Only download from official website (3pattiludogame.com.pk)
             </li>
             <li>
               <strong>Fake apps:</strong> Many fake 3 Patti Ludo apps exist - always verify source
@@ -216,7 +216,7 @@ export default function BlogIs3PattiLudoSafeLegal() {
           
           <h3 className="text-2xl font-semibold text-white mt-8 mb-4">1. Download Safety</h3>
           <ul className="list-disc pl-6 text-gray-300 mb-6 space-y-2">
-            <li><strong>Only download from official website:</strong> 3pattiludo.net.pk</li>
+            <li><strong>Only download from official website:</strong> 3pattiludogame.com.pk</li>
             <li><strong>Never download from:</strong> Third-party sites, Play Store clones, random links, WhatsApp forwards</li>
             <li><strong>Check file size:</strong> Official APK is 50-80MB - if it's much smaller/larger, it's fake</li>
             <li><strong>Verify before installing:</strong> Check reviews and user feedback</li>

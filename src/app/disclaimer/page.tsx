@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Disclaimer - 3 Patti Ludo',
     description: 'Legal disclaimer and important information about 3 Patti Ludo.',
-    url: 'https://3pattiludo.net.pk/disclaimer',
+    url: 'https://3pattiludogame.com.pk/disclaimer',
     siteName: '3 Patti Ludo',
     type: 'website',
   },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     description: 'Legal disclaimer and important information about 3 Patti Ludo.',
   },
   alternates: {
-    canonical: 'https://3pattiludo.net.pk/disclaimer',
+    canonical: 'https://3pattiludogame.com.pk/disclaimer',
   },
   robots: {
     index: true,
@@ -59,7 +59,7 @@ export default function Disclaimer() {
               {/* Main Disclaimer Content */}
               <div className="space-y-6 text-gray-300">
                 <p className="text-lg leading-relaxed">
-                  The information provided on this blog (<a href="https://www.3pattiludo.net.pk" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.3pattiludo.net.pk</a>) about <Link href="/" className="text-accent hover:underline font-semibold">3 Patti Ludo</Link> is for <strong>general informational and entertainment purposes only</strong>. We do not host, promote, or encourage any form of gambling or betting activities.
+                  The information provided on this blog (<a href="https://www.3pattiludogame.com.pk" className="text-accent hover:text-accent font-semibold" target="_blank" rel="noopener noreferrer">www.3pattiludogame.com.pk</a>) about <Link href="/" className="text-accent hover:underline font-semibold">3 Patti Ludo</Link> is for <strong>general informational and entertainment purposes only</strong>. We do not host, promote, or encourage any form of gambling or betting activities.
                 </p>
 
                 <div className="bg-[#0A1029] rounded-xl p-6 border border-accent">
@@ -138,7 +138,7 @@ export default function Disclaimer() {
             "@type": "WebPage",
             "name": "Disclaimer - 3 Patti Ludo",
             "description": "Legal disclaimer and important information about 3 Patti Ludo website.",
-            "url": "https://3pattiludo.net.pk/disclaimer"
+            "url": "https://3pattiludogame.com.pk/disclaimer"
           })
         }}
       />

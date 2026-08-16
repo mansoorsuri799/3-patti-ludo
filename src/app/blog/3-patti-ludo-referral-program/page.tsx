@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     description:
       'Share 3 Patti Ludo with friends and family and earn extra rewards. How referral codes work, signup steps, and tips to maximize your earnings.',
     type: 'article',
-    url: 'https://3pattiludo.net.pk/blog/3-patti-ludo-referral-program',
+    url: 'https://3pattiludogame.com.pk/blog/3-patti-ludo-referral-program',
   },
   alternates: {
-    canonical: 'https://3pattiludo.net.pk/blog/3-patti-ludo-referral-program',
+    canonical: 'https://3pattiludogame.com.pk/blog/3-patti-ludo-referral-program',
   },
   robots: { index: true, follow: true },
 };
@@ -170,7 +170,7 @@ export default function Blog3PattiLudoReferralProgram() {
           <p className="text-gray-300 mb-6">
             3 Patti Ludo is built for Pakistani players using local wallets. Bonuses and referrals are managed inside the official app. Always install from{' '}
             <Link href="/" className="text-[#FFA500] hover:underline font-semibold">
-              3pattiludo.net.pk
+              3pattiludogame.com.pk
             </Link>{' '}
             or the link you trust, and avoid unofficial APKs that promise impossible referral payouts. For withdrawals, the app supports methods such as JazzCash, EasyPaisa, and Bank Card—see our{' '}
             <Link href="/withdraw-money-from-3-patti-ludo" className="text-[#FFA500] hover:underline font-semibold">

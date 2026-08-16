@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: 'Complete guide to all 3 Patti Ludo bonuses and VIP rewards. Learn how to maximize welcome bonus, recharge rebates, and VIP level benefits!',
     type: 'article',
   },
-  alternates: { canonical: "https://3pattiludo.net.pk/blog/3-patti-ludo-bonuses-vip-guide" },
+  alternates: { canonical: "https://3pattiludogame.com.pk/blog/3-patti-ludo-bonuses-vip-guide" },
 };
 
 export default function Blog3PattiLudoBonusesVIPGuide() {

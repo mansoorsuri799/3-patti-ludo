@@ -106,7 +106,7 @@ export default function Footer() {
         </div>
         
         <div className="border-t border-gray-800 mt-8 pt-4 pb-3 text-center text-sm text-gray-400">
-          <p className="mb-0">© 2026 3 Patti Ludo. All rights reserved. | <Link href="/" className="hover:text-accent">3pattiludo.net.pk</Link></p>
+          <p className="mb-0">© 2026 3 Patti Ludo. All rights reserved. | <Link href="/" className="hover:text-accent">3pattiludogame.com.pk</Link></p>
         </div>
       </div>
     </footer>
